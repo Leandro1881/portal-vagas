@@ -41,6 +41,16 @@ Opções:
 
 Títulos excluídos em todas as trilhas: junior, jr, associate, entry level, intern, estágio, trainee, manager, gerente, head, director, diretor, coordenador.
 
+**"Worldwide" que é só EUA:** às vezes a região declarada é genérica ("Worldwide", "Anywhere") mas o texto do anúncio
+mostra que a vaga é só para os EUA. Isso acontece, por exemplo, no WWR. Nesse caso a região vira `USA` e a vaga sai das trilhas.
+
+Para decidir, o coletor procura dois tipos de sinal no texto:
+
+- **Sinal forte, basta um:** "US only", "must reside in the US" ou "authorized to work in the US".
+- **Sinal fraco, precisa de dois:** "401(k)", "E-Verify", "US applicants" ou "pay transparency".
+
+A regra fica em `vagas/normalize.py`, função `restrict_generic_regions`.
+
 ## Fontes: o que a documentação e os termos dizem
 
 Verificado em **2026-12-08**. Regra do projeto: nada de scraping de páginas. Só APIs, feeds ou endpoints públicos

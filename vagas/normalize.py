@@ -97,6 +97,29 @@ def infer_regions(*locations: str | None) -> list[str] | None:
     return found or None
 
 
+# Sinais de vaga só para quem mora/trabalha nos EUA. Forte = basta um; fraco = precisa de dois.
+_US_STRONG = re.compile(r"\b(?:us|u\.s\.|usa)[- ]only\b|must (?:reside|live|be (?:based|located)) in the (?:us|u\.s\.|usa|united states)\b"
+                        r"|authorized to work in the (?:us|u\.s\.|united states)\b")
+_US_WEAK = [re.compile(rx) for rx in (r"\b401\s?\(?k\)?", r"\be-verify\b", r"\bus applicants\b", r"\bpay transparency\b")]
+
+
+def us_only_signals(text: str | None) -> list[str]:
+    """Trechos do anúncio que indicam vaga restrita aos EUA (vazio se não houver evidência suficiente)."""
+    t = fold(text or "")
+    m = _US_STRONG.search(t)
+    if m:
+        return [m.group(0)]
+    weak = [m.group(0) for rx in _US_WEAK if (m := rx.search(t))]
+    return weak if len(weak) >= 2 else []
+
+
+def restrict_generic_regions(regions: list[str] | None, description: str | None) -> list[str] | None:
+    """'Worldwide'/'Anywhere' genérico + sinais de EUA no texto -> ['USA']. Região específica não é mexida."""
+    if regions and set(regions) <= {"Worldwide", "Anywhere"} and us_only_signals(description):
+        return ["USA"]
+    return regions
+
+
 # ---------------- modalidade ----------------
 _REMOTE_LOC = re.compile(r"\bremot[eo]\b|\bremota\b|home ?office|teletrabajo|work from home|\bwfh\b|anywhere|worldwide")
 _HYBRID = re.compile(r"\bhybrid\b|\bhibrid[oa]\b")
@@ -216,6 +239,10 @@ _PERIOD = (r"(?P<per>per\s+year|per\s+annum|/\s?(?:year|yr|ano|año)|a\s+year|an
 _SAL_RX = re.compile(
     _CUR + r"\s?(?P<a>" + _NUM + r")(?:\s?(?:-|–|—|to|a|até|hasta)\s?(?:" + _CUR.replace("cur", "cur2") + r"\s?)?(?P<b>" + _NUM + r"))?"
     r"(?:\s?(?:USD|BRL|EUR))?\s{0,3}(?:[,(]?\s{0,3})" + _PERIOD, re.I)
+# Período antes do valor e moeda depois: "Annual base salary range: $117,385 - $138,100 USD".
+_SAL_RX2 = re.compile(
+    r"(?P<per>annual|yearly|monthly|hourly|anual|mensal)\b[^\n$]{0,80}\n?\s*\$?\s?(?P<a>" + _NUM + r")"
+    r"\s?(?:-|–|—|to|a|até|hasta)\s?\$?\s?(?P<b>" + _NUM + r")\s?(?P<cur>USD|BRL|EUR|GBP|CAD|MXN|COP|ARS|CLP)\b", re.I)
 _CUR_MAP = {"US$": "USD", "USD": "USD", "R$": "BRL", "BRL": "BRL", "EUR": "EUR", "€": "EUR", "GBP": "GBP", "£": "GBP",
             "CAD": "CAD", "MXN": "MXN", "COP": "COP", "ARS": "ARS", "CLP": "CLP"}
 
@@ -252,7 +279,7 @@ def parse_salary_text(text: str | None) -> dict | None:
     """Só retorna salário se moeda E período estiverem explícitos no texto."""
     if not text:
         return None
-    m = _SAL_RX.search(text)
+    m = _SAL_RX.search(text) or _SAL_RX2.search(text)
     if not m:
         return None
     cur = _CUR_MAP.get(m.group("cur").upper() if m.group("cur") not in ("€", "£") else m.group("cur"))

@@ -49,6 +49,10 @@ def test_salary_requires_currency_and_period():
     assert parse_salary_text("$3.5k–$5k/month") is None        # '$' sozinho é ambíguo: não inventa moeda
     assert parse_salary_text("USD 100,000") is None             # sem período
     assert parse_salary_text("competitive salary") is None
+    # período antes, moeda depois (anúncio real da Coinbase no WWR)
+    s = parse_salary_text("Annual base salary range (excluding equity and bonus):\n$117,385 \u2014 $138,100 USD\n- Application")
+    assert (s["salary_min"], s["salary_max"], s["currency"], s["period"]) == (117385, 138100, "USD", "year")
+    assert parse_salary_text("Annual review.\n$117,385 - $138,100") is None   # sem moeda explícita
 
 
 def test_lacunas_obrigatorio_vs_desejavel():
@@ -142,3 +146,13 @@ def test_weworkremotely_fixture():
         assert j["posted_at"].startswith("2026-")
     br = next(j for j in jobs if j["title"].endswith("(Brazil)"))
     assert "Brazil" in br["regioes_aceitas"]
+
+
+def test_us_only_signals_restrict_generic_regions():
+    from vagas.normalize import restrict_generic_regions, us_only_signals
+    us = "Benefits: medical, 401(k). US Applicants: View Employee Rights and E-Verify Notice."
+    assert us_only_signals(us) and restrict_generic_regions(["Worldwide"], us) == ["USA"]
+    assert restrict_generic_regions(["Worldwide"], "Candidates must reside in the United States.") == ["USA"]
+    assert restrict_generic_regions(["Worldwide"], "We offer a 401(k) for US staff.") == ["Worldwide"]  # um sinal fraco só
+    assert restrict_generic_regions(["LATAM"], us) == ["LATAM"]          # região específica não muda
+    assert restrict_generic_regions(None, us) is None

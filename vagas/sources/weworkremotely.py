@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import feedparser
 
-from ..normalize import html_to_text, infer_regions_with_title, infer_seniority, make_job, parse_salary_text, to_iso
+from ..normalize import html_to_text, infer_regions_with_title, infer_seniority, make_job, parse_salary_text, restrict_generic_regions, to_iso
 
 NAME = "weworkremotely"
 LABEL = "We Work Remotely"
@@ -21,7 +21,7 @@ def normalize(e) -> dict:
     return make_job(
         source=NAME, source_job_id=e.get("id") or e.get("link"), title=(title or "").strip() or None,
         company=(company or "").strip() or None, location=region, is_remote=True, modalidade="remoto",
-        regioes_aceitas=infer_regions_with_title(region, title, country), seniority_inferida=infer_seniority(title),
+        regioes_aceitas=restrict_generic_regions(infer_regions_with_title(region, title, country), desc), seniority_inferida=infer_seniority(title),
         salary_min=sal.get("salary_min"), salary_max=sal.get("salary_max"), currency=sal.get("currency"),
         period=sal.get("period"), salary_raw=sal.get("salary_raw"), posted_at=posted, url=e.get("link"),
         description=desc,
