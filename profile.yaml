@@ -1,0 +1,24 @@
+# Perfil de skills usado no scoring.
+# Regra: SÓ skills. Nenhum dado pessoal (nome, CV, e-mail, telefone) neste arquivo.
+# Cada tag tem uma lista de padrões regex (case-insensitive, sem acentos) procurados no anúncio.
+
+skills:
+  sql: ['\bsql\b']
+  spark: ['pyspark', '\bspark\b']
+  databricks: ['databricks']
+  python: ['\bpython\b']
+  hive: ['\bhive\b']
+  impala: ['\bimpala\b']
+  hadoop: ['hadoop', 'cloudera', '\bhdfs\b']
+  airflow: ['airflow']
+  git: ['\bgit\b', 'gitlab', 'github']
+  power_bi: ['power ?bi']
+  modelagem_dimensional: ['dimensional model', 'modelagem dimensional', 'star schema', 'kimball', 'data modell?ing', 'modelagem de dados', 'modelado de datos']
+  etl: ['\betl\b', '\belt\b']
+
+# Lacunas: contam como "falta" e geram penalidade quando o anúncio as exige.
+lacunas:
+  dbt: ['\bdbt\b']
+  snowflake: ['snowflake']
+  aws: ['\baws\b', 'amazon web services', '\bs3\b', 'aws glue', '\bathena\b', 'redshift', '\bemr\b', 'kinesis', 'aws lambda']
+  kafka: ['kafka']

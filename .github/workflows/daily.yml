@@ -1,0 +1,87 @@
+name: coleta-diaria
+
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 12:00 UTC = 09:00 BRT (UTC-3, sem horário de verão)
+  workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta-diaria
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Histórico (SQLite) e cache HTTP persistem entre execuções via cache do Actions.
+      # Sem isso toda vaga seria "nova" todo dia. O cache expira após 7 dias sem uso.
+      - name: Restaurar histórico
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/vagas.db
+            .cache/http
+          key: estado-${{ github.run_id }}
+          restore-keys: estado-
+
+      - name: Testes
+        run: python -m pytest -q
+
+      - name: Coletar e gerar site
+        env:
+          # Notificação só funciona se notificacao.enabled: true no config.yaml
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+        run: python -m vagas.run
+
+      - name: Salvar histórico
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/vagas.db
+            .cache/http
+          key: estado-${{ github.run_id }}
+
+      - name: Relatório da execução
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-${{ github.run_id }}
+          path: data/reports/
+          retention-days: 14
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: coleta
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

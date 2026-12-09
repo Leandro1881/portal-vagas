@@ -1,0 +1,158 @@
+# Configuração do portal de vagas.
+
+http:
+  # Identifique o cliente. Não coloque e-mail pessoal aqui (o repositório pode ser público).
+  user_agent: "portal-vagas-pessoal/0.1 (+uso pessoal, baixo volume)"
+  min_interval_s: 1.0        # no máximo 1 requisição por segundo por domínio
+  timeout_s: 30
+  max_retries: 3             # backoff exponencial em 429/5xx, respeitando Retry-After
+  cache_dir: .cache/http
+
+fontes:
+  remotive:
+    enabled: true
+    category: data           # hoje a API pública ignora o filtro e devolve só ~15 vagas recentes
+    cache_ttl_h: 6           # a Remotive pede no máximo 4 chamadas/dia
+    expira_por_ausencia: false  # a API só mostra as ~15 últimas: sumir dela não significa vaga fechada
+  getonboard:
+    enabled: true
+    queries: ["analytics engineer", "data engineer", "engenheiro de dados", "ingeniero de datos"]
+    per_page: 100
+    max_pages: 3
+    cache_ttl_h: 6
+  greenhouse:
+    enabled: true            # usa só as empresas aprovadas em companies.yaml
+    cache_ttl_h: 6
+  lever:
+    enabled: true
+    cache_ttl_h: 6
+  workable:
+    enabled: true
+    cache_ttl_h: 6
+  weworkremotely:
+    enabled: true            # ToS confirmado pelo dono do projeto no navegador em 2026-12-08
+    feeds:
+      - https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss
+      - https://weworkremotely.com/remote-jobs.rss
+    cache_ttl_h: 6
+    expira_por_ausencia: false  # o feed só traz as ~100 vagas mais recentes
+
+titulos:
+  # termo -> pontos de título (0..peso de título). Busca sem acento e sem diferenciar maiúsculas.
+  ae:
+    analytics engineer: 25
+    analytics data engineer: 25
+    analytics engineering: 22
+    engenheiro de analytics: 25
+    engenheira de analytics: 25
+  de:
+    data engineer: 22
+    engenheiro de dados: 22
+    engenheira de dados: 22
+    engenheiro(a) de dados: 22
+    ingeniero de datos: 20
+    ingeniera de datos: 20
+    data engineering: 18
+  excluidos: [junior, jr, associate, entry level, intern, internship, estagio, estagiario, estagiaria, trainee, manager, gerente, head, director, diretor, diretora, coordenador, coordinator]
+
+regioes_aceitas: [Brazil, LATAM, Americas, Worldwide, Anywhere]
+aceitar_regiao_desconhecida: false   # vaga remota sem região informada fica fora das trilhas
+
+trilhas:
+  ae_gringa:
+    descricao: "AE remoto para LATAM, pago em USD, incluindo Big Techs"
+    titulos: ae
+    regioes: [LATAM, Americas, Worldwide, Anywhere]
+    remoto_obrigatorio: true
+    aceitar_hibrido_sp: false
+    nota_minima: 40
+    stack_obrigatoria: []
+    salario_minimo: null      # ex.: {valor: 3000, currency: USD, period: month}
+  ae_nacional:
+    descricao: "AE no Brasil"
+    titulos: ae
+    regioes: [Brazil]
+    remoto_obrigatorio: true
+    aceitar_hibrido_sp: true
+    nota_minima: 40
+    stack_obrigatoria: []
+    salario_minimo: null
+  de_brasil:
+    descricao: "DE no Brasil"
+    titulos: de
+    regioes: [Brazil]
+    remoto_obrigatorio: true
+    aceitar_hibrido_sp: true
+    nota_minima: 40
+    stack_obrigatoria: []
+    salario_minimo: null
+  de_latam:
+    descricao: "DE remoto para LATAM / worldwide, qualquer stack"
+    titulos: de
+    regioes: [LATAM, Americas, Worldwide, Anywhere]
+    remoto_obrigatorio: true
+    aceitar_hibrido_sp: false
+    nota_minima: 40
+    stack_obrigatoria: []
+    salario_minimo: null
+  de_nearshore:
+    descricao: "DE com Databricks em consultorias nearshore para LATAM"
+    titulos: de
+    regioes: [LATAM, Americas, Worldwide, Anywhere]
+    remoto_obrigatorio: true
+    aceitar_hibrido_sp: false
+    nota_minima: 40
+    stack_obrigatoria: [databricks]
+    salario_minimo: null
+
+scoring:
+  pesos:
+    titulo: 25
+    stack: 30
+    senioridade: 15
+    regiao_remoto: 20
+    salario: 10
+  # Penalidade por lacuna exigida no anúncio. Se só aparece como "desejável", aplica o fator.
+  penalidades: {dbt: 10, snowflake: 8, aws: 8, kafka: 5}
+  fator_desejavel: 0.3
+  penalidade_maxima: 30
+  # Salário mínimo para a nota (opcional). Sem câmbio: só compara na mesma moeda.
+  salario_alvo: []            # ex.: [{currency: USD, period: year, valor: 40000}, {currency: BRL, period: month, valor: 15000}]
+
+# Outras tecnologias reconhecidas: contam como "falta" no match de stack, sem penalidade.
+stack_extra:
+  bigquery: ['bigquery']
+  gcp: ['\bgcp\b', 'google cloud']
+  azure: ['\bazure\b', 'data factory', 'synapse']
+  looker: ['looker', 'lookml']
+  tableau: ['tableau']
+  terraform: ['terraform']
+  docker: ['docker']
+  kubernetes: ['kubernetes', '\bk8s\b']
+  scala: ['\bscala\b']
+  java: ['\bjava\b']
+  flink: ['\bflink\b']
+  fivetran: ['fivetran']
+  airbyte: ['airbyte']
+  dagster: ['dagster']
+  delta_lake: ['delta lake']
+  iceberg: ['iceberg']
+
+expiracao:
+  verificar_urls: true        # checa 404/410 em vagas ativas mais antigas
+  max_por_execucao: 30
+  dias_entre_checagens: 3
+
+site:
+  saida: site/index.html
+  dias_expiradas_visiveis: 14
+
+notificacao:
+  enabled: false              # desligada por padrão
+  nota_minima: 80
+  metodo: ntfy                # ntfy | smtp
+  # ntfy: defina NTFY_TOPIC (e opcional NTFY_SERVER) como variável de ambiente/secret.
+  # smtp: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, SMTP_TO como variáveis de ambiente/secret.
+
+db: data/vagas.db
+relatorios: data/reports

@@ -1,0 +1,130 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/empresa-x/jobs/1000",
+   "location": {
+    "name": "São Paulo, Brazil"
+   },
+   "id": 1000,
+   "updated_at": "2026-10-23T17:13:15-04:00",
+   "title": "Associate Data Engineer",
+   "first_published": "2026-10-23T17:13:15-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We are looking for a talented Associate Data Engineer to join Wildlife’s Operations team in São Paulo, Brazil.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Sitting at the intersection of business strategy, technology, and execution, our Operations organization spans Finance, Corporate Development, People, and Legal. We&#39;re on a mission to transform these functions into an AI-native operation, fundamentally rethinking how work gets done.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;This is where you come in. You will play a critical role in driving this transformation, sitting at the center of the AI revolution within our business. You will design, build, and maintain the data pipelines, AI-powered workflows, and automation systems that replace manual processes, unlock new capabilities, and enable our teams to operate at a whole new level of scale and efficiency.&lt;/span&gt;&lt;/p&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;What you&#39;ll do&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Build &amp;amp; Maintain Pipelines: Design, develop, and optimize data pipelines and integration scripts using Databricks, SQL, Python, and Git to automate workflows across the entire Operations team.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Leverage AI-Powered Development Tools: Use AI coding assistants and agentic development tools to accelerate implementation, troubleshoot complex logic, and build, test, and iterate on high-quality automation solutions efficiently.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Partner with Stakeholders: Collaborate closely with non-technical business partners to understand operational pain points, translate business logic into technical requirements, and deliver automated solutions.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Ensure Data &amp;amp; System Quality: Monitor, audit, and maintain data integrity and workflow reliability across connected operational systems.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Continuous Process Improvement: Identify bottleneck routines, map existing workflows, and proactively implement automations that eliminate manual overhead.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;What you&#39;ll need&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Education / Level: Recent graduate or early-career professional in Computer Science, Data Engineering, Software Engineering, Applied Math, or related technical fields.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Core Tech Stack: Strong foundational knowledge of programming logic, SQL, Python, and version control using Git.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Data Platform Familiarity: Hands-on project or academic experience with Databricks or PySpark/data processing environments.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;AI-Assisted Workflow: Experience or high comfort using AI coding tools (e.g., Claude Code, Codex) as a primary way to write, refactor, and speed up code development.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Cross-Functional Communication: Outstanding communication skills with the ability to explain complex technical solutions clearly to non-technical business teams.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Language &amp;amp; Presence: Advanced/Fluent English and ability to work hybrid from our São Paulo office (Itaim Bibi) 3 days/week.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;More about you&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;You are naturally curious, proactive, and thrive on solving complex logical puzzles.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;You are comfortable taking initiative and working in a fast-paced environment with ambiguity.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;You bridges the gap easily between technical implementation and business context.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;You default to leveraging technology and AI to automate repetitive problems rather than doing them manually.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;About Wildlife&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Wildlife is one of the leading mobile game developers and publishers in the world. We have released more than 60 titles, reaching billions of people around the globe. Today, we have offices in Brazil, Argentina, Ireland, and the United States. Here, we create games that will excite, intrigue, and engage our players for years to come!&lt;/span&gt;&lt;/p&gt;\n&lt;h1&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;Equal Opportunity&amp;nbsp;&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Wildlife is proud to be an Equal Opportunity and Affirmative Action employer. We do not discriminate based on race, colour, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local law.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4074147002,
+     "name": "FP&A",
+     "child_ids": [],
+     "parent_id": 4099908002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4051835002,
+     "name": "Brazil",
+     "location": null,
+     "child_ids": [
+      4022893002,
+      4080670002
+     ],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8912839002/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/empresa-x/jobs/1001",
+   "location": {
+    "name": "São Paulo"
+   },
+   "id": 1001,
+   "updated_at": "2026-10-26T09:54:37-04:00",
+   "title": "Accounting and Reporting Manager",
+   "first_published": "2026-10-26T09:53:58-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for a talented and passionate Accounting &amp;amp; Reporting manager to lead the Accounting team in our Controllership structure, responsible for the record-to-reporting cycle. This position owns the delivery of the monthly financial close up to the reporting of the consolidated financial statements on-time and with quality, contributing to the accuracy, reliability, and continuous improvement of Wildlife&#39;s financial reporting.&lt;br&gt;In our dynamic context, having strong and scalable accounting and reporting processes is critical. In this role, you will lead the team through technological innovation to incorporate automation and AI into the accounting &amp;amp; reporting process to reduce lead times, while increasing output quality and expanding the team’s capacity.&amp;nbsp;&lt;br&gt;You will work closely with FP&amp;amp;A, Tax, Treasury, and other operations and business teams to ensure proper accounting treatment of complex transactions, playing an alignment role and giving visibility in advance of consequential items to financial reporting stakeholders to avoid surprises. This role requires a strong sense of ownership, sound judgment to navigate trade-offs between accuracy, timelines, and business needs, and the ability to bring different stakeholders to alignment when priorities compete.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Supervise the monthly financial close for an international, multi-currency corporate structure, ensuring accuracy, timeliness, and quality. Anticipate blockers, raise risks early, and ensure stakeholders remain aligned through the process;&lt;/li&gt;\n&lt;li&gt;Organize the preparation and review of balance sheet reconciliations, ensuring high quality on the Balance Sheet side of the financials. Distribute status reports for CFO review;&lt;/li&gt;\n&lt;li&gt;Lead the teams involved in the Monthly Reporting Cycle to transform the current process with automation and AI, to achieve specific targets by the end of 2027 in terms of reporting lead time reduction, quality, and team capacity expansion;&lt;/li&gt;\n&lt;li&gt;Review and ensure the quality accounting policies, technical memos, and procedures (US GAAP/ IFRS), ensuring decisions are documented in a way that others (including non-technical partners) can act on;&lt;/li&gt;\n&lt;li&gt;Partner with Tax, FP&amp;amp;A, Treasury, and other Operations and Business teams to ensure proper accounting treatment of complex transactions. Listen to different perspectives, and help reach alignment through constructive discussions when priorities or interpretations diverge;&lt;/li&gt;\n&lt;li&gt;Monitor continuous improvement and operating excellence through the analysis of monthly process KPIs, and implementation of improvement actions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You Need&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor&#39;s degree in Accounting or Engineering;&lt;/li&gt;\n&lt;li&gt;Experience in managing the Accounting &amp;amp; Reporting function in a dynamic environment for complex corporate structures;&lt;/li&gt;\n&lt;li&gt;Strong knowledge of US GAAP and IFRS, including solid understanding of consolidation concepts, including intercompany eliminations, FX/CTA, and multi-entity structures;&lt;/li&gt;\n&lt;li&gt;Strong analytical and problem-solving skills, with the ability to break down complex problems and use data to support decisions;&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to engage and coordinate cross-functional stakeholders and drive alignment under tight deadlines.&lt;/li&gt;\n&lt;li&gt;Fluent English, both written and oral.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Nice to Have&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;MBA or specialization in Accounting/Finance;&lt;/li&gt;\n&lt;li&gt;Experience with multi-entity/ international structures with different functional currencies;&lt;/li&gt;\n&lt;li&gt;Proven experience in implementing accounting process and reporting improvements through process automation or data tools.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;More About You&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Strong sense of ownership and accountability: you own outcomes, not just tasks, and follow up on blockers until they are resolved;&lt;/li&gt;\n&lt;li&gt;Detail-oriented with ability to meet tight deadlines without compromising quality;&lt;/li&gt;\n&lt;li&gt;Clear and structured communication: you can present options and trade-offs to non-technical partners, document decisions so others can act on them, and adapt your message to different audiences;&lt;/li&gt;\n&lt;li&gt;Sound judgment under competing priorities: you can navigate trade-offs between accuracy, timelines, and business needs, and know when to escalate;&lt;/li&gt;\n&lt;li&gt;Collaborative and calm under pressure: you stay constructive when scope changes, help teammates when they fall behind, and bring stability rather than intensifying issues;&lt;/li&gt;\n&lt;li&gt;Candid and transparent: when errors occur, you are forthcoming and help address issues quickly rather than trying to save face;&lt;/li&gt;\n&lt;li&gt;Continuous improvement mindset: you actively look for ways to reduce closing timelines, strengthen controls, and adopt better tools and practices from the market;&lt;/li&gt;\n&lt;li&gt;Curious by nature: you continuously experiment with emerging AI tools to work faster and deliver better outcomes;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Wildlife&lt;br&gt;&lt;br&gt;&lt;/strong&gt;Wildlife is one of the world&#39;s leading mobile game developers and publishers. We have released more than 60 titles, reaching billions of people around the globe. Here, we create games that excite, intrigue, and engage our players for years to come.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Equal Opportunity&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Wildlife is proud to be an Equal Opportunity and Affirmative Action employer. We do not discriminate based on race, color, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local law.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4099908002,
+     "name": "Operations",
+     "child_ids": [
+      4092571002,
+      4074147002,
+      4042923002,
+      4117888002,
+      4092575002,
+      4092570002,
+      4117889002,
+      4099909002,
+      4074146002,
+      4074152002,
+      4113047002,
+      4042933002,
+      4075140002,
+      4042928002
+     ],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4051835002,
+     "name": "Brazil",
+     "location": null,
+     "child_ids": [
+      4022893002,
+      4080670002
+     ],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8908816002/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/empresa-x/jobs/1002",
+   "location": {
+    "name": "São Paulo, Brazil"
+   },
+   "id": 1002,
+   "updated_at": "2026-11-25T14:53:00-05:00",
+   "title": "Associate AI Automation Analyst",
+   "first_published": "2026-11-05T14:23:20-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;About The Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a curious and proactive person, focused on building internal solutions and automations for People processes at Wildlife.&lt;br&gt;The focus of the role is to work at the intersection of technology, AI and HR products, building, updating and maintaining tools that support the delivery of our main internal products, such as the performance cycle, salary review, recruiting and turnover metrics, and the reliability and updating of the area&#39;s data. This role aims to reduce the team&#39;s manual work and increase the reliability, quality and impact of our deliverables.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Tool development: Propose and build solutions for People processes, such as mass communications, data updates, employee surveys, performance cycle and salary review, and support bots (Slack, email);&lt;/li&gt;\n&lt;li&gt;Automation development: Map operational routines (onboarding, performance cycle, metrics management, internal communication, etc.) and build automated workflows using Google Apps Script, webhooks and low-code/no-code tools;&lt;/li&gt;\n&lt;li&gt;Data management and structuring: Support the creation and maintenance of historical databases, ensuring integration, standardization, cleaning and updating of information, and building quality checks to flag inconsistencies;&lt;/li&gt;\n&lt;li&gt;People Analytics: Build reports and dashboards for metrics (turnover, hiring, benefits, surveys) to support decision-making;&lt;/li&gt;\n&lt;li&gt;AI-assisted development: Use coding assistants and LLMs to speed up the delivery of scripts, new features and internal tool prototypes;&lt;/li&gt;\n&lt;li&gt;Quality and information security: Review code and automations (including AI-generated ones), ensuring compliance with LGPD (Brazilian data protection law), access permission control and protection of sensitive data;&lt;/li&gt;\n&lt;li&gt;Documentation: Document all solutions so they can run independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;strong&gt;What You&#39;ll Need&lt;/strong&gt;&lt;br&gt;&lt;em&gt;Must-have&lt;/em&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Education: Information Technology, Computer Science, Engineering, Systems Analysis or related fields (a People/Business background with a strong transition into technology is also welcome);&lt;/li&gt;\n&lt;li&gt;Automation and scripting: Hands-on experience with Google Apps Script or equivalent scripting/programming languages (JavaScript/Python);&lt;/li&gt;\n&lt;li&gt;AI applied to development: Hands-on experience using generative AI tools (ChatGPT, Claude, GitHub Copilot, Gemini) to prototype, code and debug workflows quickly;&lt;/li&gt;\n&lt;li&gt;Logic and code quality: Solid programming logic to audit, test and maintain generated code, identifying bugs or bottlenecks;&lt;/li&gt;\n&lt;li&gt;Data visualization: Hands-on knowledge of BI and dashboard tools (Google Looker Studio, Power BI, Metabase or advanced Google Sheets);&lt;/li&gt;\n&lt;li&gt;Security basics: Understanding of information security best practices, access control (RBAC/permissions) and LGPD guidelines (personal and sensitive data);&lt;/li&gt;\n&lt;li&gt;English: Intermediate level for reading, writing and conversations with teams in other countries.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;Nice to have&lt;/em&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Previous experience or interest in People/Human Resources;&lt;/li&gt;\n&lt;li&gt;Experience with HR data and systems (e.g., SAP SuccessFactors, Workday, Greenhouse);&lt;/li&gt;\n&lt;li&gt;Experience with basic version control (Git/GitHub);&lt;/li&gt;\n&lt;li&gt;Experience working at a tech company.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;em&gt;More About You&lt;/em&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You take ownership of the team&#39;s automations and tools, including maintenance, updates and fixes;&lt;/li&gt;\n&lt;li&gt;You deliver projects end to end, aligning rules and priorities directly with project stakeholders;&lt;/li&gt;\n&lt;li&gt;You bring improvement ideas, and don&#39;t just execute what was requested;&lt;/li&gt;\n&lt;li&gt;You talk to managers and other teams to understand their needs, bring new proposals and explain the tools you build;&lt;/li&gt;\n&lt;li&gt;You have strong analytical and problem-solving skills, and know how to break down a manual, bureaucratic process into logical, automatable steps;&lt;/li&gt;\n&lt;li&gt;You have guided autonomy and technical curiosity, with a constant drive to test new tools, libraries and integrations;&lt;/li&gt;\n&lt;li&gt;You communicate well with internal customers and can translate HR functional needs into technical requirements in a simple way;&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;You pay close attention to detail and handle sensitive data and confidential company information with strict care.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Wildlife&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Wildlife is one of the leading mobile game developers and publishers in the world. We have released more than 60 titles, reaching billions of people around the globe. Here, we create games that will excite, intrigue, and engage our players for years to come!&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Equal Opportunity&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Wildlife is proud to be an Equal Opportunity and Affirmative Action employer. We do not discriminate based upon race, color, national origin, gender, gender identity, sexual orientation, disability, age, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local law.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4042928002,
+     "name": "Total Rewards & People Operations",
+     "child_ids": [],
+     "parent_id": 4099909002
+    }
+   ],
+   "offices": [
+    {
+     "id": 4051835002,
+     "name": "Brazil",
+     "location": null,
+     "child_ids": [
+      4022893002,
+      4080670002
+     ],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8932474002/ai_opt_out"
+  }
+ ],
+ "meta": {
+  "total": 3
+ }
+}

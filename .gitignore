@@ -1,0 +1,13 @@
+# dados locais e cache (não versionar)
+data/
+.cache/
+.env
+*.db
+__pycache__/
+.pytest_cache/
+# CV e dados pessoais nunca entram no repositório
+*.pdf
+*.docx
+
+# site gerado (no GitHub Actions é publicado no Pages, não versionado)
+site/index.html

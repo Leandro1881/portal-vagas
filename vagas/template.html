@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vagas · Analytics Engineer &amp; Data Engineer</title>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--surface-2:#eef0f3;--text:#14171c;--muted:#5b6472;--border:#dde1e7;
+  --accent:#2457d6;--accent-ink:#fff;--good:#1d7a46;--good-bg:#e3f4ea;--warn:#9a5b00;--warn-bg:#fdf0dc;
+  --bad:#b42318;--bad-bg:#fde8e6;--chip:#eef0f3;--shadow:0 1px 2px rgba(16,24,40,.06);
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#0f1115;--surface:#171a21;--surface-2:#1f232c;--text:#e7e9ee;--muted:#9aa3b2;--border:#2a2f3a;
+  --accent:#7aa2ff;--accent-ink:#0f1115;--good:#5fd394;--good-bg:#12301f;--warn:#f3b35b;--warn-bg:#33260f;
+  --bad:#ff8a80;--bad-bg:#3a1714;--chip:#242935;--shadow:none;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--border);padding:10px 14px;display:flex;gap:10px;align-items:center}
+header h1{font-size:16px;margin:0;flex:1;line-height:1.2}
+header h1 small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+button,select,input{font:inherit;color:inherit}
+.btn{border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:7px 11px;cursor:pointer;min-height:36px}
+.btn:hover{background:var(--surface-2)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:12px}
+details.filters{background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);margin-bottom:12px}
+details.filters>summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+details.filters>summary::-webkit-details-marker{display:none}
+details.filters>summary::after{content:"▾";color:var(--muted)}
+details.filters[open]>summary::after{content:"▴"}
+.grid{display:grid;grid-template-columns:1fr;gap:10px;padding:0 14px 14px}
+.field{display:flex;flex-direction:column;gap:4px}
+.field>span{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.field input[type=search],.field input[type=number],.field select{border:1px solid var(--border);background:var(--bg);border-radius:8px;padding:8px 10px;min-height:38px;width:100%}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.check{display:flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 9px;font-size:12px;background:var(--chip);border:1px solid transparent;white-space:nowrap}
+button.chip{cursor:pointer;min-height:28px}
+button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.chip.good{background:var(--good-bg);color:var(--good)}
+.chip.bad{background:var(--bad-bg);color:var(--bad)}
+.chip.warn{background:var(--warn-bg);color:var(--warn)}
+.chip.new{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.toolbar{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:4px 0 10px}
+.count{color:var(--muted);font-size:13px}
+.list{display:grid;gap:10px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);display:grid;gap:8px}
+.card.st-descartada{opacity:.55}
+.card.st-aplicada{border-left:4px solid var(--good)}
+.card.st-salva{border-left:4px solid var(--accent)}
+.card.expired{opacity:.6}
+.top{display:flex;gap:12px;align-items:flex-start}
+.score{flex:none;width:48px;height:48px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.s-hi{background:var(--good-bg);color:var(--good)}.s-mid{background:var(--warn-bg);color:var(--warn)}.s-lo{background:var(--bad-bg);color:var(--bad)}
+.card h2{font-size:16px;margin:0 0 2px;line-height:1.3}
+.card h2 a{color:var(--text);text-decoration:none}
+.card h2 a:hover{text-decoration:underline}
+.meta{margin:0;color:var(--muted);font-size:13px}
+.small{font-size:13px;color:var(--muted);margin:0}
+.why summary{cursor:pointer;font-size:13px;color:var(--accent);font-weight:600}
+.why table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+.why td,.why th{padding:4px 6px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.why td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.why .lbl{font-size:12px;color:var(--muted);margin:6px 0 4px;font-weight:600}
+.actions{display:flex;gap:6px;flex-wrap:wrap}
+.actions .btn{font-size:13px;padding:5px 10px;min-height:32px}
+.actions .btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.empty{text-align:center;color:var(--muted);padding:40px 10px}
+footer{color:var(--muted);font-size:12px;padding:20px 12px 40px;max-width:1100px;margin:0 auto}
+footer ul{padding-left:18px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:720px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .field.wide{grid-column:1/-1}
+}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Vagas AE &amp; DE <small id="sub"></small></h1>
+  <button class="btn" id="theme" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+</header>
+<div class="wrap">
+  <details class="filters" id="filters">
+    <summary>Filtros</summary>
+    <div class="grid">
+      <label class="field wide"><span>Busca</span><input type="search" id="q" placeholder="título, empresa, local, stack…"></label>
+      <label class="field"><span>Trilha</span><select id="trilha"><option value="">Todas</option></select></label>
+      <label class="field"><span>Nota mínima: <b id="notaOut">0</b></span><input type="range" id="nota" min="0" max="100" step="5" value="0"></label>
+      <label class="field"><span>País / região</span><select id="pais"><option value="">Todos</option></select></label>
+      <label class="field"><span>Senioridade</span><select id="sen"><option value="">Todas</option></select></label>
+      <div class="field"><span>Salário mínimo (mensal)</span>
+        <div class="row"><input type="number" id="salMin" min="0" step="100" placeholder="ex.: 4000" style="flex:1">
+        <select id="salCur" aria-label="Moeda" style="width:auto"></select></div>
+        <label class="check"><input type="checkbox" id="salOnly"> só com salário informado</label>
+      </div>
+      <div class="field"><span>Status</span>
+        <select id="status">
+          <option value="ativas">Sem descartadas</option><option value="">Todas</option>
+          <option value="none">Sem status</option><option value="salva">Salvas</option>
+          <option value="aplicada">Aplicadas</option><option value="descartada">Descartadas</option>
+        </select>
+      </div>
+      <div class="field"><span>Ordenar por</span>
+        <select id="sort"><option value="score">Nota</option><option value="date">Data</option></select>
+      </div>
+      <div class="field"><span>Outros</span>
+        <label class="check"><input type="checkbox" id="new24"> novas nas últimas 24h</label>
+        <label class="check"><input type="checkbox" id="showExp"> mostrar expiradas</label>
+      </div>
+      <div class="field wide"><span>Stack (todas as selecionadas)</span><div class="chips" id="stack"></div></div>
+      <div class="field wide"><div class="row"><button class="btn" type="button" id="reset">Limpar filtros</button></div></div>
+    </div>
+  </details>
+  <div class="toolbar">
+    <span class="count" id="count" aria-live="polite"></span>
+    <button class="btn primary" type="button" id="csv">Exportar CSV</button>
+  </div>
+  <main class="list" id="list"></main>
+</div>
+<footer>
+  <p><b>A nota é calculada por este portal</b> a partir do anúncio e do perfil de skills. Ela não vem das fontes. Título, empresa, local e salário aparecem como a fonte publicou. Candidate-se sempre pelo link original.</p>
+  <p id="runInfo"></p>
+  <p>Status (salvar, aplicada, descartada) fica só neste navegador (localStorage).</p>
+</footer>
+<script id="data" type="application/json">/*__DATA__*/{}</script>
+<script>
+(function(){
+"use strict";
+var DATA = JSON.parse(document.getElementById("data").textContent || "{}");
+var JOBS = DATA.jobs || [];
+var LABELS = DATA.fontes || {};
+var TRILHAS = DATA.trilhas || {};
+var SKEY = "vagas.status.v1", TKEY = "vagas.theme";
+var $ = function(id){return document.getElementById(id);};
+
+// ---------- tema ----------
+function applyTheme(t){document.documentElement.setAttribute("data-theme", t);}
+var saved = null; try{saved = localStorage.getItem(TKEY);}catch(e){}
+applyTheme(saved || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+$("theme").addEventListener("click", function(){
+  var t = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  applyTheme(t); try{localStorage.setItem(TKEY, t);}catch(e){}
+});
+if (window.matchMedia && matchMedia("(min-width: 720px)").matches) $("filters").open = true;
+
+// ---------- status local ----------
+var ST = {}; try{ST = JSON.parse(localStorage.getItem(SKEY) || "{}");}catch(e){ST = {};}
+function setStatus(id, s){ if (ST[id] === s) delete ST[id]; else ST[id] = s; try{localStorage.setItem(SKEY, JSON.stringify(ST));}catch(e){} }
+
+// ---------- utilidades ----------
+function esc(s){return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function safeUrl(u){return /^https?:\/\//i.test(u || "") ? u : "#";}
+function fmtDate(iso){ if(!iso) return null; var d = new Date(iso); return isNaN(d) ? null : d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit",year:"2-digit"}); }
+var PER = {year:"ano", month:"mês", hour:"hora"};
+function fmtNum(n){return Number(n).toLocaleString("pt-BR",{maximumFractionDigits:0});}
+function salaryText(j){
+  if (j.currency && (j.salary_min != null || j.salary_max != null)) {
+    var r = j.salary_min != null && j.salary_max != null && j.salary_max !== j.salary_min ? fmtNum(j.salary_min) + "–" + fmtNum(j.salary_max) : fmtNum(j.salary_max != null ? j.salary_max : j.salary_min);
+    return j.currency + " " + r + (j.period ? " / " + (PER[j.period] || j.period) : "");
+  }
+  return j.salary_raw || null;
+}
+function monthly(j){
+  var v = j.salary_max != null ? j.salary_max : j.salary_min;
+  if (v == null || !j.currency) return null;
+  if (j.period === "month") return v; if (j.period === "year") return v / 12; return null;
+}
+function isNew24(j){ var d = new Date(j.first_seen_at); return !isNaN(d) && (Date.now() - d.getTime()) < 864e5; }
+function regions(j){ return j.regioes_aceitas || []; }
+function scoreClass(s){ return s >= 70 ? "s-hi" : (s >= 50 ? "s-mid" : "s-lo"); }
+var SEN = {senior:"Sênior", pleno:"Pleno", "pleno/senior":"Pleno/Sênior", especialista:"Especialista", lead:"Lead/Staff", junior:"Júnior", intern:"Estágio", gestao:"Gestão"};
+var MOD = {remoto:"Remoto", hibrido:"Híbrido", presencial:"Presencial"};
+
+// ---------- opções dos filtros ----------
+function uniq(arr){ return Array.from(new Set(arr)).filter(function(x){return x != null && x !== "";}).sort(function(a,b){return String(a).localeCompare(String(b), "pt-BR");}); }
+function fill(sel, values, labeler){ values.forEach(function(v){ var o = document.createElement("option"); o.value = v; o.textContent = labeler ? labeler(v) : v; sel.appendChild(o); }); }
+fill($("trilha"), Object.keys(TRILHAS), function(k){ return k + " · " + TRILHAS[k]; });
+fill($("pais"), uniq([].concat.apply([], JOBS.map(regions))));
+fill($("sen"), uniq(JOBS.map(function(j){return j.seniority_inferida || "(não identificada)";})), function(v){ return SEN[v] || v; });
+fill($("salCur"), uniq(JOBS.map(function(j){return j.currency;})).length ? uniq(JOBS.map(function(j){return j.currency;})) : ["USD"]);
+var STACK_SEL = new Set();
+uniq([].concat.apply([], JOBS.map(function(j){return j.stack_tags || [];}))).forEach(function(t){
+  var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = t; b.setAttribute("aria-pressed","false");
+  b.addEventListener("click", function(){ if (STACK_SEL.has(t)) STACK_SEL.delete(t); else STACK_SEL.add(t); b.setAttribute("aria-pressed", STACK_SEL.has(t)); render(); });
+  $("stack").appendChild(b);
+});
+
+// ---------- filtro ----------
+function current(){
+  var f = {q: $("q").value.trim().toLowerCase(), trilha: $("trilha").value, nota: +$("nota").value, pais: $("pais").value,
+    sen: $("sen").value, salMin: parseFloat($("salMin").value), salCur: $("salCur").value, salOnly: $("salOnly").checked,
+    status: $("status").value, sort: $("sort").value, new24: $("new24").checked, showExp: $("showExp").checked};
+  $("notaOut").textContent = f.nota; return f;
+}
+function haystack(j){ return [j.title, j.company, j.location, (j.stack_tags||[]).join(" "), regions(j).join(" "), LABELS[j.source]].join(" ").toLowerCase(); }
+function filtered(){
+  var f = current();
+  var out = JOBS.filter(function(j){
+    var st = ST[j.id] || "none";
+    if (!f.showExp && j.status === "expirada") return false;
+    if (f.trilha && (j.trilhas || []).indexOf(f.trilha) < 0) return false;
+    if ((j.score || 0) < f.nota) return false;
+    if (f.pais && regions(j).indexOf(f.pais) < 0) return false;
+    if (f.sen && (j.seniority_inferida || "(não identificada)") !== f.sen) return false;
+    if (f.new24 && !isNew24(j)) return false;
+    if (f.status === "ativas" && st === "descartada") return false;
+    if (f.status && f.status !== "ativas" && st !== f.status) return false;
+    if (f.salOnly && !salaryText(j)) return false;
+    if (!isNaN(f.salMin) && f.salMin > 0) { var m = monthly(j); if (m == null || j.currency !== f.salCur || m < f.salMin) return false; }
+    if (STACK_SEL.size) { var tags = j.stack_tags || []; for (var t of STACK_SEL) if (tags.indexOf(t) < 0) return false; }
+    if (f.q && haystack(j).indexOf(f.q) < 0) return false;
+    return true;
+  });
+  out.sort(function(a,b){
+    if (f.sort === "date") { var da = a.posted_at || a.first_seen_at || "", db = b.posted_at || b.first_seen_at || ""; return db.localeCompare(da) || (b.score - a.score); }
+    return (b.score - a.score) || String(b.posted_at || "").localeCompare(String(a.posted_at || ""));
+  });
+  return out;
+}
+
+// ---------- render ----------
+function whyHtml(j){
+  var d = j.score_detalhe || {}; var rows = (d.criterios || []).map(function(c){
+    return "<tr><td>" + esc(c.criterio) + "</td><td class=n>" + esc(c.pontos) + " / " + esc(c.max) + "</td><td>" + esc(c.motivo) + "</td></tr>";
+  }).join("");
+  (d.penalidades || []).forEach(function(p){
+    rows += "<tr><td>Penalidade " + esc(p.tag) + "</td><td class=n>" + esc(p.pontos) + "</td><td>" + (p.tipo === "obrigatorio" ? "exigido no anúncio" : "citado como desejável") + "</td></tr>";
+  });
+  rows += "<tr><th>Nota</th><th class=n>" + esc(j.score) + "</th><th></th></tr>";
+  var tem = (d.tem || []).map(function(t){return "<span class='chip good'>" + esc(t) + "</span>";}).join("") || "<span class=small>nenhuma identificada</span>";
+  var falta = (d.falta || []).map(function(x){
+    var cls = x.tipo === "obrigatorio" ? "bad" : (x.tipo === "desejavel" ? "warn" : "");
+    var suf = x.tipo === "obrigatorio" ? " (exigido)" : (x.tipo === "desejavel" ? " (desejável)" : "");
+    return "<span class='chip " + cls + "'>" + esc(x.tag + suf) + "</span>";
+  }).join("") || "<span class=small>nada</span>";
+  return "<details class=why><summary>Por que essa nota</summary><table>" + rows + "</table>" +
+    "<div class=lbl>Você tem</div><div class=chips>" + tem + "</div><div class=lbl>Falta</div><div class=chips>" + falta + "</div></details>";
+}
+function card(j){
+  var st = ST[j.id] || "";
+  var chips = [];
+  if (j.status === "expirada") chips.push("<span class='chip bad'>expirada</span>");
+  else if (isNew24(j)) chips.push("<span class='chip new'>nova</span>");
+  (j.trilhas || []).forEach(function(t){ chips.push("<span class=chip>" + esc(t) + "</span>"); });
+  if (j.modalidade) chips.push("<span class=chip>" + esc(MOD[j.modalidade] || j.modalidade) + "</span>");
+  if (j.seniority_inferida) chips.push("<span class=chip>" + esc(SEN[j.seniority_inferida] || j.seniority_inferida) + "</span>");
+  regions(j).forEach(function(r){ chips.push("<span class=chip>" + esc(r) + "</span>"); });
+  var sal = salaryText(j);
+  var posted = fmtDate(j.posted_at), first = fmtDate(j.first_seen_at);
+  var url = safeUrl(j.url);
+  var btn = function(s, label){ return "<button type=button class=btn data-id='" + esc(j.id) + "' data-s='" + s + "' aria-pressed='" + (st === s) + "'>" + label + "</button>"; };
+  return "<article class='card" + (st ? " st-" + st : "") + (j.status === "expirada" ? " expired" : "") + "'>" +
+    "<div class=top><div class='score " + scoreClass(j.score || 0) + "' title='Nota de aderência (calculada pelo portal)'>" + esc(j.score) + "</div>" +
+    "<div><h2><a href='" + esc(url) + "' target=_blank rel='noopener noreferrer'>" + esc(j.title) + "</a></h2>" +
+    "<p class=meta>" + esc(j.company || "empresa não informada") + (j.location ? " · " + esc(j.location) : "") + "</p></div></div>" +
+    "<div class=chips>" + chips.join("") + "</div>" +
+    "<p class=small>Salário: " + (sal ? esc(sal) : "não informado") + "</p>" +
+    "<p class=small>Fonte: <a href='" + esc(url) + "' target=_blank rel='noopener noreferrer'>" + esc(LABELS[j.source] || j.source) + "</a>" +
+    (posted ? " · publicada " + posted : "") + (first ? " · vista desde " + first : "") + "</p>" +
+    whyHtml(j) +
+    "<div class=actions>" + btn("salva", "Salvar") + btn("aplicada", "Aplicada") + btn("descartada", "Descartar") + "</div></article>";
+}
+var LAST = [];
+function render(){
+  LAST = filtered();
+  $("list").innerHTML = LAST.length ? LAST.map(card).join("") : "<p class=empty>Nenhuma vaga com esses filtros.</p>";
+  $("count").textContent = LAST.length + " de " + JOBS.length + " vagas";
+}
+$("list").addEventListener("click", function(e){
+  var b = e.target.closest("button[data-s]"); if (!b) return;
+  setStatus(b.getAttribute("data-id"), b.getAttribute("data-s")); render();
+});
+["q","trilha","nota","pais","sen","salMin","salCur","salOnly","status","sort","new24","showExp"].forEach(function(id){
+  $(id).addEventListener(id === "q" || id === "nota" || id === "salMin" ? "input" : "change", render);
+});
+$("reset").addEventListener("click", function(){
+  ["q","salMin"].forEach(function(id){$(id).value = "";}); $("nota").value = 0;
+  ["trilha","pais","sen","sort"].forEach(function(id){$(id).selectedIndex = 0;}); $("status").value = "ativas";
+  ["salOnly","new24","showExp"].forEach(function(id){$(id).checked = false;});
+  STACK_SEL.clear(); document.querySelectorAll("#stack .chip").forEach(function(b){b.setAttribute("aria-pressed","false");}); render();
+});
+
+// ---------- CSV ----------
+$("csv").addEventListener("click", function(){
+  var cols = ["nota","titulo","empresa","local","modalidade","regioes","senioridade","salario","trilhas","stack_tem","stack_falta","status_local","status","fonte","url","publicada","vista_desde"];
+  var q = function(v){ v = v == null ? "" : String(v); return /[";\n\r]/.test(v) ? "\"" + v.replace(/"/g, "\"\"") + "\"" : v; };
+  var lines = [cols.join(";")].concat(LAST.map(function(j){
+    var d = j.score_detalhe || {};
+    return [j.score, j.title, j.company, j.location, j.modalidade, regions(j).join(", "), j.seniority_inferida, salaryText(j),
+      (j.trilhas||[]).join(", "), (d.tem||[]).join(", "), (d.falta||[]).map(function(x){return x.tag;}).join(", "),
+      ST[j.id] || "", j.status, LABELS[j.source] || j.source, j.url, j.posted_at, j.first_seen_at].map(q).join(";");
+  }));
+  var blob = new Blob(["﻿" + lines.join("\r\n")], {type: "text/csv;charset=utf-8"});
+  var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  var dt = new Date(), p2 = function(n){return (n < 10 ? "0" : "") + n;};
+  a.download = "vagas-" + dt.getFullYear() + "-" + p2(dt.getMonth() + 1) + "-" + p2(dt.getDate()) + ".csv"; document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 0);
+});
+
+// ---------- cabeçalho / rodapé ----------
+var gen = DATA.generated_at ? new Date(DATA.generated_at) : null;
+$("sub").textContent = "atualizado " + (gen && !isNaN(gen) ? gen.toLocaleString("pt-BR") : "—");
+var run = DATA.run || {};
+var parts = Object.keys(run.fontes || {}).map(function(k){ var s = run.fontes[k]; return (LABELS[k] || k) + ": " + (s.ok ? s.coletadas + " coletadas" : "falhou"); });
+$("runInfo").textContent = parts.length ? "Última execução · " + parts.join(" · ") : "";
+render();
+})();
+</script>
+</body>
+</html>

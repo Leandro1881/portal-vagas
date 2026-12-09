@@ -1,0 +1,902 @@
+{
+ "data": [
+  {
+   "id": "vaga-0",
+   "type": "job",
+   "attributes": {
+    "title": "Software Engineer Full-Stack",
+    "description_headline": "Requisitos (excluyentes):",
+    "description": "<p>Para postular, buscamos un perfil con <strong>experiencia comprobable de al menos 4 años</strong> como Software Engineer Full Stack o rol similar.</p><ul><li>Dominio de <strong>Java</strong> y <strong>Spring Boot</strong> para desarrollo backend.</li><li>Experiencia sólida en desarrollo frontend con <strong>React</strong>.</li><li>Experiencia comprobable en <strong>Google Cloud Platform (GCP)</strong> (excluyente).</li><li>Manejo de <strong>APIs REST</strong> y <strong>bases de datos relacionales</strong>.</li><li>Disponibilidad para modalidad <strong>híbrida</strong> en <strong>Santiago</strong> (excluyente).</li><li>Conocimiento de <strong>CI/CD</strong> y contenedores (<strong>Docker</strong>, <strong>Kubernetes</strong>).</li><li>Disponibilidad para incorporarse <strong>lo antes posible</strong>.</li></ul><p>Valoramos especialmente la capacidad de trabajar en equipo, colaborar con negocio y analítica, comunicar bien el avance y tomar responsabilidad sobre la calidad del software. También buscamos criterio para proponer mejoras, respetar buenas prácticas y participar activamente en revisiones de código.</p>",
+    "projects": "<p>En Xintec buscamos fortalecer un equipo de tecnología enfocado en Tecnología / Servicios Financieros, trabajando en la construcción y mantención de soluciones escalables que soportan procesos críticos del negocio. El rol de Software Engineer Full Stack integra backend y frontend, desarrollando aplicaciones end-to-end desplegadas en Google Cloud Platform (GCP). En este contexto, la persona contribuirá al diseño, desarrollo y operación de servicios que consumen APIs, integran datos relacionales y evolucionan junto con las necesidades del negocio, promoviendo buenas prácticas de desarrollo y colaboración con equipos de negocio y analítica.</p>",
+    "functions_headline": "Descripción del cargo:",
+    "functions": "<p>Buscamos incorporar a nuestro equipo a un/a <strong>Software Engineer Full Stack</strong> con experiencia sólida en el desarrollo de aplicaciones end-to-end sobre <strong>Google Cloud Platform</strong>. El rol forma parte de un equipo de tecnología dentro del rubro de servicios financieros, enfocado en construir y mantener soluciones escalables que soportan procesos críticos del negocio, tanto en backend como en frontend.</p><ul><li>Diseñar, desarrollar y mantener servicios backend con <strong>Java</strong> y <strong>Spring Boot</strong>.</li><li>Construir y evolucionar interfaces de usuario con <strong>React</strong>.</li><li>Desplegar y operar soluciones sobre <strong>Google Cloud Platform (GCP)</strong>.</li><li>Integrar aplicaciones con servicios internos, <strong>APIs</strong> y <strong>bases de datos</strong> relacionales.</li><li>Participar en revisiones de código, definición de arquitectura y buenas prácticas de desarrollo.</li><li>Colaborar con equipos de negocio y analítica para traducir requerimientos en soluciones técnicas escalables.</li></ul>",
+    "benefits_headline": "Beneficios",
+    "benefits": "<p>Te ofrecemos:</p><ul><li>Aguinaldo (bonificación) de fiestas patrias y navidad.</li><li>Seguro de salud complementario, vida y catastrófico.</li><li>Caja de compensación Los Andes.</li><li>Posibilidad de capacitación vinculada a las necesidades de la empresa.</li><li>Bono de colación (almuerzo).</li><li>Bono de vacaciones.</li></ul><p>La posición es <strong>híbrida</strong> en <strong>Santiago, Chile</strong>, para que puedas combinar colaboración presencial con trabajo flexible.</p>",
+    "desirable_headline": "Deseable:",
+    "desirable": "<ul><li>Experiencia previa en industrias reguladas (banca, seguros, servicios financieros).</li><li>Certificaciones en <strong>GCP</strong>.</li></ul><p>Si además has trabajado en contextos de alta criticidad y trazabilidad, y conoces prácticas de desarrollo orientadas a escalabilidad, serás un gran aporte para nuestro equipo.</p>",
+    "remote": false,
+    "remote_modality": "hybrid",
+    "remote_zone": null,
+    "countries": [
+     "Chile"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Programming",
+    "perks": [],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1796246255,
+    "response_time_in_days": {
+     "min": 1,
+     "max": 4
+    },
+    "applications_count": 67,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": [
+      {
+       "id": "1",
+       "type": "tenant_city",
+       "attributes": {
+        "name": "Santiago",
+        "country": "Chile"
+       }
+      }
+     ]
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 2,
+       "type": "tag"
+      },
+      {
+       "id": 587,
+       "type": "tag"
+      },
+      {
+       "id": 123,
+       "type": "tag"
+      },
+      {
+       "id": 355,
+       "type": "tag"
+      },
+      {
+       "id": 422,
+       "type": "tag"
+      },
+      {
+       "id": 141,
+       "type": "tag"
+      },
+      {
+       "id": 209,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "xintec",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 7"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-0"
+   }
+  },
+  {
+   "id": "vaga-1",
+   "type": "job",
+   "attributes": {
+    "title": "Senior Software Engineer – Data Sources",
+    "description_headline": "Requisitos del cargo",
+    "description": "<ul><li>Tienes 5+ años de experiencia en desarrollo backend, construyendo y manteniendo sistemas en producción (no solo proyectos académicos o prototipos).</li><li>Dominas Python como lenguaje principal: escribes código limpio, legible y testeado, y lo has usado para construir servicios server-side en un entorno real.</li><li>Tienes experiencia con servicios en la nube, específicamente AWS: sabes en qué servicios se ejecutan tus aplicaciones y cómo se configuran para producción.</li><li>Manejas contenedores con Docker: empaquetas tus aplicaciones, las ejecutas en distintos entornos y sabes resolver problemas de imágenes y dependencias.</li><li>Tienes experiencia práctica con CI/CD: has construido o mantenido pipelines que corren tests y despliegan cambios de forma automatizada.</li><li>Aplicas conocimientos de DevOps en tu día a día: monitoreo, logs y alertas para detectar y resolver problemas en producción.</li><li>Escribes pruebas unitarias y de integración como parte natural de tu trabajo.</li><li>Tienes inglés avanzado, oral y escrito, para colaborar a diario con equipos en Estados Unidos (reuniones, documentación y revisiones técnicas).</li><li>Tienes disponibilidad para trabajar en modalidad híbrida en Santiago, 12 días por mes, en nuestras oficinas de Gran Torre Costanera.</li></ul>",
+    "projects": "<p>Acerca de Checkr</p><p>Checkr está creando una plataforma de datos para facilitar la toma de decisiones seguras y justas. Fundada en 2014, la tecnología y la sólida plataforma de datos de Checkr ayudan a clientes a evaluar los riesgos y garantizar la seguridad y el cumplimiento normativo para crear lugares de trabajo y comunidades de confianza. </p><p><strong>Sobre el equipo y el rol</strong><br>El equipo de Data Sources construye el backend que obtiene y procesa datos desde fuentes externas, para que nuestros clientes puedan verificar información de forma rápida y confiable. Buscamos a alguien senior que diseñe, despliegue y mantenga servicios en Python sobre la nube, con foco en calidad, rendimiento y confiabilidad.</p>",
+    "functions_headline": "Responsabilidades del Cargo",
+    "functions": "<ul><li>Diseñar, implementar y testear código server-side en Python, desplegado en la nube.</li><li>Mantener y evolucionar servicios que procesan datos de múltiples fuentes externas.</li><li>Optimizar el rendimiento y la confiabilidad del código con buenas prácticas.</li><li>Escribir y mantener pruebas unitarias y de integración.</li><li>Contribuir a los pipelines de CI/CD y a la infraestructura en AWS con contenedores (Docker).</li><li>Resolver incidentes en producción con autonomía, identificando la causa raíz.</li><li>Colaborar con equipos de ingeniería y producto en Santiago y Estados Unidos.</li><li>Documentar decisiones técnicas y compartir conocimiento con el equipo.</li></ul>",
+    "benefits_headline": "Conditions",
+    "benefits": "<ul><li>Un entorno de colaboración y rápido movimiento</li><li>Formar parte de una empresa internacional con sede en Estados Unidos</li><li>Asignación por aprendizaje y desarrollo $3.000 USD al año</li><li>Remuneración competitiva y oportunidades de promoción profesional y personal</li><li>Cobertura médica, dental y oftalmológica del 100% para empleados y dependientes</li><li>Vacaciones adicionales de 5 días y flexibilidad para tomarse tiempo libre</li></ul><p>En Checkr, creemos que un entorno de trabajo híbrido fortalece la colaboración, impulsa la innovación y fomenta la conexión. Nuestras sedes principales son Denver, CO, San Francisco, CA, y Santiago, Chile.</p><p><strong>Igualdad de oportunidades laborales en Checkr</strong></p><p>Checkr se compromete a contratar a personas cualificadas y con talento de diversos orígenes para todos sus puestos tecnológicos, no tecnológicos y de liderazgo. Checkr cree que la reunión y celebración de orígenes, cualidades y culturas únicas enriquece el lugar de trabajo.</p>",
+    "desirable_headline": "Experiencia deseable ",
+    "desirable": "<ul><li>Experiencia en parsing y procesamiento de datos.</li><li>Experiencia en ingeniería inversa de APIs no públicas.</li><li>Experiencia con PostgreSQL.</li><li>Conocimiento de Django ORM y Django REST Framework.</li><li>Sólida base en protocolos de red.</li><li>Buen conocimiento de tecnologías web y móviles.</li></ul>",
+    "remote": false,
+    "remote_modality": "hybrid",
+    "remote_zone": null,
+    "countries": [
+     "Chile"
+    ],
+    "lang": "en",
+    "category_name": "Programming",
+    "perks": [],
+    "min_salary": 3500,
+    "max_salary": 4400,
+    "published_at": 1796226386,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 13,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": [
+      {
+       "id": "1",
+       "type": "tenant_city",
+       "attributes": {
+        "name": "Santiago",
+        "country": "Chile"
+       }
+      }
+     ]
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 18,
+       "type": "tag"
+      },
+      {
+       "id": 36857,
+       "type": "tag"
+      },
+      {
+       "id": 887,
+       "type": "tag"
+      },
+      {
+       "id": 141,
+       "type": "tag"
+      },
+      {
+       "id": 422,
+       "type": "tag"
+      },
+      {
+       "id": 888,
+       "type": "tag"
+      },
+      {
+       "id": 863,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "checkr-cl",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 8"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-1"
+   }
+  },
+  {
+   "id": "vaga-2",
+   "type": "job",
+   "attributes": {
+    "title": "Data Engineer",
+    "description_headline": "📋 Requisitos",
+    "description": "<ul><li>Profesional en Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software o carreras afines.</li><li>Mínimo 3 años de experiencia en Ingeniería de Datos o roles similares.</li><li>Dominio sólido de SQL.</li><li>Experiencia en procesos ETL/ELT y manejo de pipelines de datos.</li><li>Experiencia práctica trabajando con Databricks en ambientes Azure.</li><li>Conocimientos de Apache Spark y PySpark para procesamiento y transformación de datos.</li><li>Experiencia trabajando con Delta Lake / Delta Tables.</li><li>Experiencia con Lakeflow Declarative Pipelines (antes Delta Live Tables / DLT).</li><li>Experiencia en troubleshooting y resolución de incidencias en procesos de datos.</li><li>Experiencia en validación y reconciliación de datos.</li><li>Capacidad para elaborar y mantener documentación técnica.</li></ul>",
+    "projects": "<p>🎯 Objetivo del Rol</p><p>Apoyar la ejecución operativa de las actividades relacionadas con la migración y apagado de DataMarts, contribuyendo a reducir la carga operativa del equipo técnico y asegurando la correcta ejecución, validación y continuidad de los procesos de datos.</p><p>La persona trabajará bajo los lineamientos de la Líder Técnica, enfocándose en la ejecución y soporte de actividades técnicas, sin responsabilidad de liderar la migración end-to-end.</p>",
+    "functions_headline": "🛠️ Funciones Principales",
+    "functions": "<ul><li>Ejecutar y monitorear procesos de ETL/ELT y pipelines de datos.</li><li>Realizar troubleshooting y resolver incidencias relacionadas con procesos y flujos de datos.</li><li>Ejecutar validaciones y pruebas de reconciliación de datos para garantizar su calidad y consistencia.</li><li>Apoyar las actividades operativas de migración y apagado de DataMarts.</li><li>Documentar procesos, incidencias, soluciones y procedimientos técnicos.</li><li>Dar seguimiento a las actividades asignadas y reportar avances o hallazgos a la Líder Técnica.</li><li>Trabajar con tecnologías de procesamiento y transformación de datos en Databricks, participando en la ejecución, monitoreo y resolución de incidencias de pipelines.</li></ul>",
+    "benefits_headline": "🌟 Beneficios del Archer",
+    "benefits": "<p>En ARKHO fomentamos una cultura de aprendizaje continuo, impulsamos la innovación tecnológica y promovemos un entorno de trabajo flexible, inclusivo y respetuoso, que valora tanto el desarrollo profesional como el bienestar personal.</p><ul><li>📆 Día administrativo semestral hasta los 12 meses</li><li>🌴 Week off: 5 días de vacaciones extra</li><li>🎉 ¡Celebra tu cumpleaños!</li><li>📚 Path de entrenamiento</li><li>☁ Certificaciones AWS</li><li>💍 Regalo por casamiento + 5 días hábiles libres</li><li>👶 Regalo por nacimiento de hijos</li><li>🎒 Kit escolar</li><li>🎁 Bonda (plataforma de descuentos y bienestar)</li><li>🧘♀ ARKHO Open Door</li></ul>",
+    "desirable_headline": "🎓 Deseables",
+    "desirable": "<ul><li>Conocimiento de arquitectura Medallion (Bronze, Silver y Gold).</li><li>Experiencia en proyectos de migración de datos, modernización de plataformas o migración/apagado de DataMarts.</li><li>Conocimientos en buenas prácticas de procesamiento, calidad y monitoreo de datos.</li><li>Experiencia en ambientes productivos y soporte operativo de pipelines de datos.</li><li>Conocimiento de herramientas de control de versiones como Git.</li><li>Experiencia trabajando bajo metodologías ágiles y con equipos multidisciplinarios.</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Data Science / Analytics",
+    "perks": [],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1796165989,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 108,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": "colombia",
+       "type": "country",
+       "attributes": {
+        "name": "Colombia"
+       }
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 3,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 64,
+       "type": "tag"
+      },
+      {
+       "id": 82627,
+       "type": "tag"
+      },
+      {
+       "id": 1066,
+       "type": "tag"
+      },
+      {
+       "id": 155,
+       "type": "tag"
+      },
+      {
+       "id": 126,
+       "type": "tag"
+      },
+      {
+       "id": 227,
+       "type": "tag"
+      },
+      {
+       "id": 3307,
+       "type": "tag"
+      },
+      {
+       "id": 5043,
+       "type": "tag"
+      },
+      {
+       "id": 938,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "arkhotech",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 9"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-2"
+   }
+  },
+  {
+   "id": "vaga-3",
+   "type": "job",
+   "attributes": {
+    "title": "Data Engineer Azure para Soporte",
+    "description_headline": "Requisitos indispensables",
+    "description": "<ul><li>Profesional en Ingeniería de Sistemas, Informática, Software, Telecomunicaciones o carreras afines.</li><li>Mínimo 3 años de experiencia en soporte técnico, operación de plataformas de datos o servicios cloud.</li><li>Experiencia en operación y soporte de soluciones de datos en ambientes productivos.</li><li>Conocimientos en Microsoft Azure y sus principales servicios de datos.</li><li>Experiencia con Azure Data Factory, Azure Databricks, Azure Synapse Analytics y Azure Data Lake.</li><li>Manejo de SQL y bases de datos.</li><li>Experiencia en monitoreo de pipelines, procesos ETL, jobs batch y workflows.</li><li>Conocimientos en análisis de incidentes, troubleshooting y gestión de problemas.</li><li>Fundamentos de integración y procesamiento de datos.</li><li>Inglés nivel B1.</li></ul><p><strong>Competencias</strong></p><ul><li>Pensamiento analítico y capacidad de resolución de problemas.</li><li>Comunicación asertiva y orientación al cliente.</li><li>Trabajo colaborativo y coordinación con equipos multidisciplinarios.</li><li>Planificación y organización.</li><li>Atención al detalle y orientación a la calidad.</li><li>Capacidad de aprendizaje y adaptación.</li><li>Proactividad e iniciativa para identificar oportunidades de mejora.</li></ul>",
+    "projects": "<p><strong>Objetivo del cargo</strong></p><p>Garantizar la continuidad operativa, disponibilidad y estabilidad de una plataforma de datos en Microsoft Azure, mediante actividades de monitoreo, soporte técnico de primer y segundo nivel, gestión de incidentes, análisis de procesos y seguimiento de cargas batch y flujos de datos en tiempo real, asegurando el cumplimiento de los SLA y la calidad de la información en ambientes productivos.</p>",
+    "functions_headline": "Funciones principales",
+    "functions": "<ul><li>Monitorear la ejecución de procesos batch, pipelines ETL y flujos de datos en tiempo real, identificando retrasos, errores y degradaciones.</li><li>Realizar seguimiento y validación de la integridad y consistencia de los datos en las diferentes capas de procesamiento.</li><li>Ejecutar procedimientos operativos documentados, incluyendo reprocesamiento de jobs, ejecución de tareas bajo demanda y atención de errores conocidos.</li><li>Monitorear plataformas y servicios de Azure mediante herramientas de observabilidad, análisis de logs y gestión de alertas.</li><li>Brindar soporte técnico N1 y N2 a plataformas de datos, identificando incidentes, realizando diagnósticos y aplicando soluciones según los procedimientos establecidos.</li><li>Gestionar incidentes relacionados con servicios cloud, procesamiento de datos, conectividad, mensajería y bases de datos.</li><li>Realizar análisis de causa raíz, documentar hallazgos y elaborar informes técnicos para el escalamiento a equipos especializados.</li><li>Ejecutar actividades operativas de optimización y control de costos en Azure, identificando recursos ociosos y oportunidades de mejora.</li><li>Apoyar la gestión de ambientes, reinicios de servicios, actualizaciones, certificados y recursos de infraestructura.</li><li>Elaborar reportes periódicos de ejecución, consumo de recursos, costos, alertas e indicadores operativos.</li><li>Mantener actualizada la documentación técnica, los registros de incidentes y los procedimientos de soporte.</li><li>Participar en reuniones de seguimiento, coordinación y planificación con equipos técnicos y de negocio.</li><li>Brindar atención bajo esquema de turnos rotativos, garantizando la continuidad del servicio.</li></ul>",
+    "benefits_headline": "Condiciones de la posición",
+    "benefits": "<ul><li>Modalidad remota.</li><li>Disponibilidad para trabajar en turnos rotativos bajo esquema de operación 24/7.</li><li>Disponibilidad para atender incidentes críticos y cumplir acuerdos de nivel de servicio (SLA).</li><li>Preferiblemente, profesionales residentes en Perú; se considerarán candidatos de otros países de Latinoamérica.</li></ul>",
+    "desirable_headline": "Requisitos deseables",
+    "desirable": "<ul><li>Experiencia en monitoreo con Azure Monitor, Log Analytics y consultas KQL.</li><li>Conocimientos de Grafana y herramientas de gestión de alertas e incidentes.</li><li>Experiencia con Kubernetes (AKS), Kafka e IBM MQ.</li><li>Conocimientos de Cosmos DB.</li><li>Experiencia en optimización y gestión de costos cloud (FinOps).</li><li>Conocimientos en automatización de procesos y scripting.</li><li>Familiaridad con prácticas DevOps y DataOps.</li><li>Conocimientos básicos de modelamiento de datos.</li><li>Experiencia previa en el sector financiero o banca.</li></ul><p><strong>Certificaciones deseables</strong></p><ul><li>Microsoft Azure Fundamentals (AZ-900).</li><li>Microsoft Azure Administrator Associate (AZ-104) o certificaciones equivalentes.</li><li>Databricks Certified Data Engineer Associate o certificaciones similares.</li></ul>",
+    "remote": true,
+    "remote_modality": "fully_remote",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "es",
+    "category_name": "Customer Support",
+    "perks": [
+     "remote_full"
+    ],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1796140378,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 116,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 3,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 64,
+       "type": "tag"
+      },
+      {
+       "id": 155,
+       "type": "tag"
+      },
+      {
+       "id": 175,
+       "type": "tag"
+      },
+      {
+       "id": 1256,
+       "type": "tag"
+      },
+      {
+       "id": 1285,
+       "type": "tag"
+      },
+      {
+       "id": 1938,
+       "type": "tag"
+      },
+      {
+       "id": 36958,
+       "type": "tag"
+      },
+      {
+       "id": 37015,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "factor-it-y-compania-sac",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 10"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-3"
+   }
+  },
+  {
+   "id": "vaga-4",
+   "type": "job",
+   "attributes": {
+    "title": "SAP Datasphere Engineer",
+    "description_headline": "Requerimientos indispensables",
+    "description": "<ul><li>+<strong>5 años de experiencia trabajando en el ecosistema SAP.</strong></li><li><strong>Inglés intermedio-avanzado o avanzado</strong>, con capacidad para comunicarse en contextos profesionales y técnicos. (Obligatorio)</li><li>+2 años de experiencia sólida y hands-on con <strong>SAP Datasphere</strong>, incluyendo data modeling, Analytical Models, Views, Spaces y capacidades de integración. (Obligatorio)</li><li>Experiencia con <strong>SAP BW</strong>, comprendiendo su arquitectura y componentes: InfoProviders, ADSOs, CompositeProviders y Transformations.</li><li><strong>Experiencia demostrada participando en</strong><strong>al menos un proyecto de migración o modernización de SAP BW a SAP Datasphere, </strong>participando directamente en tareas de modelado, integración o migración.</li><li>Experiencia práctica integrando SAP Datasphere con <strong>SAP Analytics Cloud (SAC)</strong>.</li><li>Dominio de herramientas de integración de SAP Datasphere: Replication Flows, Data Flows, CDS Views y Remote Tables.</li><li>Buen dominio de <strong>SQL</strong>, incluyendo queries complejas, joins, aggregations, data transformations y performance optimization.</li><li>Conocimientos sólidos de Data Warehousing, arquitectura de datos y patrones de integración SAP.</li></ul>",
+    "projects": "<div>En Improving South America, brindamos servicios de TI para transformar la percepción del profesional de TI. Nos enfocamos en consultoría de TI, desarrollo de software y formación ágil. </div><div>La empresa promueve una cultura de trabajo excepcional basada en el trabajo en equipo, la excelencia y la diversión, con enfoque en crecimiento personal y recompensas compartidas. Al integrarse, el/la candidato/a formará parte de una comunidad que prioriza la comunicación abierta y relaciones laborales sólidas a largo plazo, respaldada por una estructura de desarrollo profesional y aprendizaje continuo.</div>",
+    "functions_headline": "Responsabilidades del rol",
+    "functions": "<p>Buscamos <strong>Senior SAP Datasphere Engineer</strong> con experiencia en arquitectura, modelado e integración de datos dentro del ecosistema SAP. Serás responsable de diseñar y desarrollar soluciones analíticas utilizando SAP Datasphere, participando en iniciativas de modernización de SAP BW y migración de modelos de datos hacia nuevas arquitecturas.</p><p><strong>Lo que harás:</strong></p><ul><li>Diseñar y desarrollar modelos de datos, vistas y modelos analíticos en SAP Datasphere.</li><li>Participar en proyectos de migración y modernización de SAP BW hacia SAP Datasphere.</li><li>Desarrollar pipelines de integración y transformación utilizando Replication Flows, Data Flows y Transformation Flows.</li><li>Integrar fuentes SAP y no SAP, incluyendo SAP S/4HANA, SAP BW y CDS Views.</li><li>Construir modelos analíticos y capas de consumo para SAP Analytics Cloud (SAC).</li><li>Optimizar consultas SQL, transformaciones y procesos de integración de datos.</li><li>Resolver problemas de conectividad, procesamiento y performance en entornos SAP.</li><li>Colaborar con arquitectos, consultores funcionales y equipos de negocio para implementar soluciones escalables.</li></ul>",
+    "benefits_headline": "Beneficios que ofrecemos",
+    "benefits": "<ul><li>Contrato a largo plazo.</li><li>100% Remoto.</li><li>Vacaciones y PTOs</li><li>Posibilidad de recibir 2 bonos al año.</li><li>2 revisiones salariales al año.</li><li>Clases de inglés.</li><li>Equipamiento Apple.</li><li>Plataforma de cursos en linea</li><li>Budget para compra de libros.</li><li>Budget para compra de materiales de trabajo</li><li>mucho mas..</li></ul>",
+    "desirable_headline": "Plus relevante",
+    "desirable": "<ul><li>Experiencia con SAP Analytics Cloud Planning: Planning Models, Data Actions e integración con Datasphere.</li><li>Conocimientos de SAP HANA, SQLScript y Calculation Views.</li><li>Experiencia con SAP Business Data Cloud (BDC), BDC Cockpit y administración de landscapes.</li><li>Experiencia desarrollando y publicando Custom Data Products en SAP BDC.</li><li>Conocimientos de SAP BDC Connect e integración con Databricks o Google Cloud.</li><li>Experiencia con SAP BW/4HANA y proyectos de modernización.</li><li>Conocimientos de SAP Data Provisioning Agent y Operational Data Provisioning (ODP).</li><li>Experiencia con seguridad, autorizaciones y transport management en SAP Datasphere.</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Data Science / Analytics",
+    "perks": [
+     "computer_provided",
+     "informal_dresscode"
+    ],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1796069277,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 19,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": "argentina",
+       "type": "country",
+       "attributes": {
+        "name": "Argentina"
+       }
+      },
+      {
+       "id": "brasil",
+       "type": "country",
+       "attributes": {
+        "name": "Brasil"
+       }
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 38029,
+       "type": "tag"
+      },
+      {
+       "id": 84940,
+       "type": "tag"
+      },
+      {
+       "id": 64,
+       "type": "tag"
+      },
+      {
+       "id": 1691,
+       "type": "tag"
+      },
+      {
+       "id": 36988,
+       "type": "tag"
+      },
+      {
+       "id": 1875,
+       "type": "tag"
+      },
+      {
+       "id": 86595,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "improving",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 11"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-4"
+   }
+  },
+  {
+   "id": "vaga-5",
+   "type": "job",
+   "attributes": {
+    "title": "Data Engineer Senior",
+    "description_headline": "Requerimientos del cargo",
+    "description": "<ul><li>3-5 años de experiencia en <strong>Data Engineering</strong> o Ingeniería de Software con manejo de grandes volúmenes de datos.</li><li>Experiencia trabajando con <strong>Azure Databricks</strong>.</li><li>Experiencia en procesos de <strong>extracción, transformación, carga e integración de datos</strong>.</li><li>Conocimientos de <strong>arquitectura de datos, infraestructura y computación en la nube</strong>, preferiblemente Azure.</li><li>Experiencia aplicando <strong>buenas prácticas de desarrollo e integración continua</strong>.</li></ul>",
+    "projects": "<p><strong>Global Mobility Apex, S.A.</strong> es una corporación multinacional de bebidas y alimentos fundada en 1885, con presencia en más de 14 países y más de 15,000 colaboradores. Nuestro portafolio de bebidas es el más amplio de la región, con socios estratégicos como PepsiCo y AB InBev. En los últimos años hemos impulsado una expansión global, estructurándonos en cuatro unidades de negocio: apex (transformación), cbc (distribución), beliv (innovación en bebidas) y bia (alimentos). </p>",
+    "functions_headline": "Funciones del cargo",
+    "functions": "<p><strong>Diseño y optimización de soluciones de datos:</strong> Diseñar, construir y optimizar soluciones de datos de extremo a extremo sobre <strong>Azure Databricks</strong>, asegurando rendimiento, confiabilidad, seguridad y eficiencia en costos.</p><p><strong>Procesamiento de datos:</strong> Coordinar el funcionamiento de los diferentes entornos donde se ejecutan los procesos de procesamiento de datos, asegurando su correcta operación.</p><p><strong>ETL e integración de datos:</strong> Extraer, transformar y cargar datos de acuerdo con las necesidades del negocio, desarrollando integraciones eficientes que permitan realizar la ingesta de la información requerida.</p><p><strong>Integración continua:</strong> Generar flujos de integración continua que permitan validar de forma eficaz los desarrollos y procesos implementados.</p><p><strong>Mentoría:</strong> Mentorizar a ingenieros junior, promoviendo buenas prácticas de desarrollo y soluciones escalables.</p><p><strong>Mejora continua:</strong> Proponer e implementar mejoras tecnológicas que permitan optimizar los flujos y soluciones de datos.</p><h3><h3><strong>Principales retos</strong><br></h3></h3><ul><li>Diseñar y mantener estructuras de datos eficientes, escalables e intuitivas.</li><li>Mantener buenas prácticas de código en el desarrollo de soluciones.</li><li>Procesar volúmenes de datos en crecimiento sin incrementar de forma descontrolada los costos en la nube.</li><li>Implementar mecanismos de <strong>data quality</strong> sin afectar la velocidad de procesamiento.</li></ul>",
+    "benefits_headline": "Condiciones",
+    "benefits": "<ul><li>Ambiente de trabajo colaborativo y dinámico.</li><li>Desarrollo profesional continuo y oportunidades de crecimiento.</li><li>Flexibilidad de horarios y equilibrio entre vida laboral y personal.</li></ul>",
+    "desirable_headline": "Deseables",
+    "desirable": "<ul><li>Postgrado o especialización en Ingeniería de Datos, Big Data o Arquitectura Cloud.</li><li>Experiencia específica trabajando con servicios y arquitectura sobre <strong>Microsoft Azure</strong>.</li></ul>",
+    "remote": true,
+    "remote_modality": "fully_remote",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "es",
+    "category_name": "Data Science / Analytics",
+    "perks": [
+     "remote_full",
+     "flexible_hours",
+     "health_coverage"
+    ],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1796065164,
+    "response_time_in_days": {
+     "min": 26,
+     "max": 40
+    },
+    "applications_count": 85,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 2201,
+       "type": "tag"
+      },
+      {
+       "id": 1938,
+       "type": "tag"
+      },
+      {
+       "id": 938,
+       "type": "tag"
+      },
+      {
+       "id": 175,
+       "type": "tag"
+      },
+      {
+       "id": 1875,
+       "type": "tag"
+      },
+      {
+       "id": 155,
+       "type": "tag"
+      },
+      {
+       "id": 235,
+       "type": "tag"
+      },
+      {
+       "id": 746,
+       "type": "tag"
+      },
+      {
+       "id": 422,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "grupo-mariposa",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 12"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-5"
+   }
+  },
+  {
+   "id": "vaga-6",
+   "type": "job",
+   "attributes": {
+    "title": "Front-end Engineer (React + TypeScript)",
+    "description_headline": "Requisitos del cargo",
+    "description": "<ul><li>5+ años de experiencia como Frontend Developer o en un rol técnico afín, construyendo interfaces en producción.</li><li>Dominio sólido de HTML, CSS, TypeScript y React.</li><li>Comprensión sólida de SEO técnico: HTML semántico, Core Web Vitals (LCP, INP, CLS), optimización de imágenes y cómo el renderizado del lado del cliente afecta el rastreo de los buscadores.</li><li>Experiencia escribiendo pruebas unitarias y pruebas de integración automatizadas.</li><li>Capacidad para resolver problemas con autonomía y trabajar con ownership en un entorno de ritmo rápido.</li><li>Hábito de mantenerte al día con las tendencias y herramientas del ecosistema frontend.</li><li>Disponibilidad para trabajar en modalidad híbrida en Santiago, 3 días por semana, en nuestras oficinas de Gran Torre Costanera.</li><li>Nivel de inglés B2 </li></ul>",
+    "projects": "<p>Acerca de Checkr</p><p>Checkr está creando una plataforma de datos para facilitar la toma de decisiones seguras y justas. Fundada en 2014, la tecnología y la sólida plataforma de datos de Checkr ayudan a clientes a evaluar los riesgos y garantizar la seguridad y el cumplimiento normativo para crear lugares de trabajo y comunidades de confianza. </p><p><strong>Sobre el rol</strong><br>Buscamos a un/a Frontend Engineer que sea dueño/a de la experiencia web que ven nuestros clientes: desde aplicaciones dinámicas en React y TypeScript hasta páginas rápidas, bien posicionadas y fáciles de encontrar. Trabajarás con autonomía, con impacto directo en el producto y con influencia real en las decisiones técnicas del equipo.</p>",
+    "functions_headline": "Responsabilidades del Cargo ",
+    "functions": "<ul><li>Diseñar, definir la arquitectura, implementar y mantener aplicaciones web en React y TypeScript que mejoren la experiencia de nuestros clientes.</li><li>Asumir la propiedad de tus entregables de punta a punta, desde la idea hasta producción y su mantenimiento.</li><li>Escribir y mantener pruebas unitarias y de integración que garanticen entregables de alta calidad.</li><li>Construir páginas estáticas en HTML + CSS, responsivas y livianas, y email templates atractivos y compatibles con distintos clientes de correo.</li><li>Aplicar buenas prácticas de SEO técnico: HTML semántico, estructura correcta de encabezados, etiquetas meta y Open Graph, y Core Web Vitals.</li><li>Identificar de forma proactiva problemas de rendimiento, accesibilidad y experiencia de usuario, y proponer soluciones concretas.</li><li>Participar en las discusiones y decisiones técnicas del equipo, aportando criterio y compartiendo lo que aprendes.</li><li>Colaborar con equipos de producto, diseño e ingeniería en Santiago y Estados Unidos.</li></ul>",
+    "benefits_headline": "Conditions",
+    "benefits": "<ul><li>Un entorno de colaboración y rápido movimiento</li><li>Formar parte de una empresa internacional con sede en Estados Unidos</li><li>Asignación por aprendizaje y desarrollo $3.000 USD al año</li><li>Remuneración competitiva y oportunidades de promoción profesional y personal</li><li>Cobertura médica, dental y oftalmológica del 100% para empleados y dependientes</li><li>Vacaciones adicionales de 5 días y flexibilidad para tomarse tiempo libre</li></ul><p>En Checkr, creemos que un entorno de trabajo híbrido fortalece la colaboración, impulsa la innovación y fomenta la conexión. Nuestras sedes principales son Denver, CO, San Francisco, CA, y Santiago, Chile.</p><p><strong>Igualdad de oportunidades laborales en Checkr</strong></p><p>Checkr se compromete a contratar a personas cualificadas y con talento de diversos orígenes para todos sus puestos tecnológicos, no tecnológicos y de liderazgo. Checkr cree que la reunión y celebración de orígenes, cualidades y culturas únicas enriquece el lugar de trabajo.</p>",
+    "desirable_headline": "Experiencia deseable ",
+    "desirable": "<ul><li>Familiaridad con Redux, React Query, Jest y Cypress.</li><li>Experiencia práctica con frameworks SSR/SSG (Next.js, Astro, Remix o similares) y estrategias de renderizado orientadas a SEO.</li></ul>",
+    "remote": false,
+    "remote_modality": "hybrid",
+    "remote_zone": null,
+    "countries": [
+     "Chile"
+    ],
+    "lang": "en",
+    "category_name": "Programming",
+    "perks": [
+     "flexible_hours",
+     "remote_partial",
+     "health_coverage",
+     "computer_provided",
+     "informal_dresscode",
+     "vacation_over_legal",
+     "beverages_and_snacks"
+    ],
+    "min_salary": 2800,
+    "max_salary": 3600,
+    "published_at": 1795728179,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 24,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": [
+      {
+       "id": "1",
+       "type": "tenant_city",
+       "attributes": {
+        "name": "Santiago",
+        "country": "Chile"
+       }
+      }
+     ]
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 123,
+       "type": "tag"
+      },
+      {
+       "id": 259,
+       "type": "tag"
+      },
+      {
+       "id": 11,
+       "type": "tag"
+      },
+      {
+       "id": 12,
+       "type": "tag"
+      },
+      {
+       "id": 1828,
+       "type": "tag"
+      },
+      {
+       "id": 85578,
+       "type": "tag"
+      },
+      {
+       "id": 888,
+       "type": "tag"
+      },
+      {
+       "id": 863,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "checkr-cl",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 8"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-6"
+   }
+  },
+  {
+   "id": "vaga-7",
+   "type": "job",
+   "attributes": {
+    "title": "Senior Data Engineer (Snowflake)",
+    "description_headline": "Requisitos para tener éxito en el cargo",
+    "description": "<ul><li>Al menos 5 años de experiencia en ingeniería de datos o funciones técnicas equivalentes, con desarrollo y operación de pipelines en producción.</li><li>Experiencia práctica en Snowflake implementando soluciones de ingesta, transformación y modelado de datos.</li><li>SQL avanzado para desarrollar transformaciones, consultas analíticas y procesos de carga incremental.</li><li>Dominio de Python para integración, automatización y procesamiento de datos.</li><li>Experiencia con stages, carga de archivos y mecanismos de procesamiento incremental o automatización en Snowflake.</li><li>Comprensión de la arquitectura de Snowflake, incluyendo almacenamiento, virtual warehouses y su impacto en rendimiento y costos.</li><li>Conocimientos sólidos de modelado dimensional, procesos ETL/ELT y diseño de soluciones analíticas.</li><li>Experiencia con plataformas cloud como Azure, AWS o Google Cloud.</li><li>Conocimientos de calidad de datos, permisos y control de acceso basado en roles.</li><li>Experiencia con Git y prácticas de pruebas y despliegue de pipelines.</li><li>Capacidad para trabajar con autonomía y colaborar con equipos distribuidos.</li><li>Inglés oral y escrito avanzado para trabajar directamente con colegas y stakeholders de Estados Unidos. Requisito excluyente.</li></ul>",
+    "projects": "<p><strong>Describe el proyecto y el equipo</strong></p><p>Somos una consultora IT enfocada principalmente en clientes B2B de distintos sectores. Desarrollamos soluciones de datos adaptadas a sus operaciones para transformar información dispersa en datos confiables para análisis, reporting y decisiones de negocio.</p><p>Tu foco será diseñar, desarrollar y mantener pipelines y modelos de datos en Snowflake, integrando distintas fuentes y mejorando la calidad, disponibilidad y rendimiento de la información. Los clientes, fuentes y requerimientos variarán según cada proyecto.</p><p>Al incorporarte, revisarás las fuentes, soluciones existentes y prioridades de tu asignación. Tendrás responsabilidad técnica sobre tus entregables, desde el diseño hasta su operación y mejora, aportando a las decisiones de arquitectura y orientando al equipo en buenas prácticas de ingeniería de datos.</p><p>Te incorporarás a Integratz SPA en Chile, donde contamos con un Project Manager y un Data Engineer, y colaborarás con el equipo de Estados Unidos.</p>",
+    "functions_headline": "Responsabilidades",
+    "functions": "<ul><li>Diseñar, desarrollar y mantener pipelines de ingesta y transformación de datos en Snowflake.</li><li>Integrar información proveniente de bases de datos, APIs, archivos y almacenamiento cloud mediante los conectores, herramientas y procesos definidos para cada proyecto.</li><li>Implementar procesos ETL/ELT y cargas incrementales, gestionando dependencias, errores y reprocesamientos.</li><li>Utilizar mecanismos de carga como stages, COPY INTO y Snowpipe según las necesidades de ingesta.</li><li>Implementar transformaciones y automatizaciones mediante SQL, Streams y Tasks o Dynamic Tables, seleccionando el enfoque adecuado para cada caso.</li><li>Desarrollar modelos de datos analíticos que faciliten el reporting y el consumo por herramientas de BI.</li><li>Implementar validaciones de calidad, controles de consistencia y monitoreo de los pipelines.</li><li>Analizar y optimizar consultas, procesos de carga y configuración de virtual warehouses para mejorar rendimiento y eficiencia de costos.</li><li>Aplicar controles de acceso basados en roles y buenas prácticas de protección de datos, conforme a las políticas del cliente.</li><li>Contribuir a decisiones de arquitectura y orientar técnicamente sobre buenas prácticas de ingeniería de datos.</li><li>Documentar fuentes, modelos, pipelines y decisiones técnicas; investigar y resolver incidentes en producción.</li><li>Colaborar con profesionales técnicos y de negocio, explicando avances, riesgos y decisiones de manera clara.</li></ul>",
+    "benefits_headline": "Lo que ofrecemos",
+    "benefits": "<ul><li>Responsabilidad técnica sobre soluciones de datos y participación en decisiones de diseño.</li><li>Oportunidad de contribuir al crecimiento del equipo de ingeniería de datos en Chile y sus prácticas técnicas.</li><li>Colaboración con profesionales de tecnología, datos y consultoría del equipo de Estados Unidos.</li><li>Trabajo completamente remoto desde Chile.</li><li>Oportunidades de crecimiento profesional y certificaciones.</li><li>Cultura de equipo inclusiva y colaborativa.</li><li>Acceso a plataformas y herramientas modernas de datos.</li></ul>",
+    "desirable_headline": "Habilidades y experiencias deseables",
+    "desirable": "<ul><li>Experiencia con Snowpark para Python.</li><li>Experiencia con dbt para transformación, pruebas y documentación de datos.</li><li>Experiencia con herramientas de orquestación o integración como Airflow, Azure Data Factory o Fivetran.</li><li>Participación en migraciones desde plataformas de datos tradicionales hacia Snowflake.</li><li>Experiencia integrando Snowflake con Power BI u otras herramientas de BI.</li><li>Familiaridad con gobierno de datos, metadatos, linaje y protección de información sensible.</li><li>Experiencia implementando CI/CD y pruebas automatizadas para soluciones de datos.</li><li>Certificaciones SnowPro o certificaciones cloud relacionadas.</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Data Science / Analytics",
+    "perks": [
+     "flexible_hours",
+     "computer_provided"
+    ],
+    "min_salary": 3200,
+    "max_salary": 4000,
+    "published_at": 1794849278,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 35,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": "chile",
+       "type": "country",
+       "attributes": {
+        "name": "Chile"
+       }
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 889,
+       "type": "tag"
+      },
+      {
+       "id": 64,
+       "type": "tag"
+      },
+      {
+       "id": 18,
+       "type": "tag"
+      },
+      {
+       "id": 82627,
+       "type": "tag"
+      },
+      {
+       "id": 1691,
+       "type": "tag"
+      },
+      {
+       "id": 36871,
+       "type": "tag"
+      },
+      {
+       "id": 53,
+       "type": "tag"
+      },
+      {
+       "id": 2201,
+       "type": "tag"
+      },
+      {
+       "id": 24313,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "integratz-spa",
+      "type": "company",
+      "attributes": {
+       "name": "Empresa 13"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/vaga-7"
+   }
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "total_pages": 1
+ }
+}

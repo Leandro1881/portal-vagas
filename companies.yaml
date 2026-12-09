@@ -1,0 +1,61 @@
+# Empresas consultadas nos job boards públicos de Greenhouse, Lever e Workable.
+# O coletor lê SÓ a seção "aprovadas". "candidatas" foi descoberta por busca web e validada
+# na API em 2026-12-08 (total de vagas / vagas de dados / vagas de dados em região compatível).
+# Todas as candidatas foram aprovadas pelo dono do projeto em 2026-12-08.
+# Para adicionar uma empresa: valide o token na API e inclua aqui.
+
+aprovadas:
+  greenhouse:
+
+    # Consultorias / nearshore e empresas LATAM
+    - {token: artefactlinkedin, nome: Artefact, nota: "131 / 13 / 4 - AE Colombia e Mexico"}
+    - {token: coderoad, nome: CodeRoad, nota: "23 / 3 / 2 - DE Latin America"}
+    - {token: nimblegravity, nome: Nimble Gravity, nota: "15 / 2 / 2 - DE LATAM (Remote)"}
+    - {token: factored, nome: Factored, nota: "12 / 1 / 1 - Senior AE (Snowflake) Latin America"}
+    - {token: nearform, nome: Nearform, nota: "23 / 2 / 0 - já teve DE contrato Brasil"}
+    - {token: wizeline, nome: Wizeline, nota: "29 / 1 / 0"}
+    # Brasil
+    - {token: vtex, nome: VTEX, nota: "30 / 1 / 1 - AE Brazil"}
+    - {token: quintoandar, nome: QuintoAndar, nota: "92 / 2 / 2 - Staff DE Brasil"}
+    - {token: inter, nome: Banco Inter, nota: "81 / 5 / 2 - DE BH/SP"}
+    - {token: stone, nome: Stone, nota: "151 / 1 / 1 - Senior AE híbrido Floripa"}
+    - {token: wildlifestudios, nome: Wildlife Studios, nota: "12 / 1 / 1"}
+    - {token: c6bank, nome: C6 Bank, nota: "171 / 0 / 0"}
+    - {token: ebanx, nome: EBANX, nota: "41 / 0 / 0"}
+    - {token: clara, nome: Clara, nota: "124 / 1 / 0 - DE Mexico"}
+    # Big Techs / produto (remoto costuma ser só EUA; o filtro de região descarta)
+    - {token: canonical, nome: Canonical, nota: "319 / 1 / 1 - remoto worldwide"}
+    - {token: gitlab, nome: GitLab, nota: "228 / 1 / 1"}
+    - {token: databricks, nome: Databricks, nota: "818 / 6 / 0"}
+    - {token: stripe, nome: Stripe, nota: "738 / 2 / 0"}
+    - {token: twilio, nome: Twilio, nota: "100 / 3 / 3 - remoto US/Irlanda"}
+    - {token: reddit, nome: Reddit, nota: "177 / 2 / 2 - remoto US"}
+    - {token: coinbase, nome: Coinbase, nota: "255 / 7 / 6 - remoto US"}
+    - {token: samsara, nome: Samsara, nota: "306 / 5 / 5 - remoto US/Canadá"}
+    - {token: instacart, nome: Instacart, nota: "104 / 2 / 2"}
+    - {token: discord, nome: Discord, nota: "31 / 3 / 1"}
+    - {token: doordashusa, nome: DoorDash, nota: "403 / 5 / 1"}
+    - {token: cloudflare, nome: Cloudflare, nota: "540 / 3 / 0"}
+    - {token: elastic, nome: Elastic, nota: "364 / 2 / 0"}
+    - {token: okta, nome: Okta, nota: "344 / 2 / 0"}
+    - {token: robinhood, nome: Robinhood, nota: "179 / 2 / 0"}
+  lever:
+
+    - {token: muttdata, nome: Mutt Data, nota: "28 / 9 / 1 - DE Databricks LATAM"}
+    - {token: massive-rocket, nome: Massive Rocket, nota: "25 / 4 / 4 - DE Anywhere in Latin America"}
+    - {token: zencore, nome: Zencore, nota: "20 / 2 / 2 - Senior DE LATAM"}
+    - {token: ciandt, nome: CI&T, nota: "93 / 5 / 3 - DE/AE Brasil"}
+    - {token: metabase, nome: Metabase, nota: "21 / 1 / 1 - AE Remote North & South America"}
+    - {token: applydigital, nome: Apply Digital, nota: "13 / 1 / 0"}
+    - {token: zartis, nome: Zartis, nota: "4 / 0 / 0"}
+    - {token: xepelin, nome: Xepelin, nota: "13 / 0 / 0"}
+  workable: []
+    # Nenhuma conta testada tinha vagas. A Workable limita (429) quem consulta contas
+    # inexistentes; só inclua contas confirmadas.
+
+candidatas: {}
+
+descartadas:
+  - {token: jobgether, plataforma: lever, motivo: "Board da Jobgether (repost de parceiros); a ToS da Jobgether proíbe extração automatizada"}
+  - {token: nubank, plataforma: greenhouse, motivo: "board existe mas com 0 vagas"}
+  - {token: remotecom, plataforma: greenhouse, motivo: "board com 0 vagas"}

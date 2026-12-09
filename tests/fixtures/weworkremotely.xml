@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss">
+  <channel>
+    <title>We Work Remotely: Back-End Programming Jobs</title>
+    <link>https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss</link>
+    <description>We Work Remotely: Back-End Programming Jobs</description>
+    <language>en-US</language>
+    <ttl>60</ttl>
+    <item>
+      
+      <title>Empresa 1: Senior/Principal Backend Software Engineer (Decisioning)</title>
+      <region>Anywhere in the World</region>
+      <country></country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0171/7540/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Canada (Remote)
+&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B.&lt;/em&gt;&lt;br&gt;&lt;br&gt;&lt;em&gt;We’re consistently recognized for our collaborative and inclusive culture. Most recently, we were named one of the World’s Top Fintech Companies by CNBC, Best Places to Work by Built In, Best Places to Work by the San Francisco Business Times, America’s Greatest Workplaces by Newsweek, Best Startup Employer by Forbes, and Healthiest Employers by Phoenix Business Journal.&lt;/em&gt;&lt;br&gt;&lt;br&gt;&lt;em&gt;We’re looking for new team members who get excited about designing and delivering new and better products. Come join us and help build a better financial future for millions of people.&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;span&gt;About the Role:&lt;br&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;We are seeking a talented, hands-on Senior or Principal Backend Software Developer with strong expertise in Java and Spring Boot to help design, build, and scale the core systems that power Upgrade’s Decisioning platform.&amp;nbsp;In this role, you will work closely with Engineering, Data Science, Risk, QA, and DevOps to develop scalable, reliable, and high-performing backend services that support credit decisioning, underwriting, and fraud prevention across our products.&lt;/p&gt;
+&lt;p&gt;You will play a key role in architecting microservices, optimizing system performance, improving existing infrastructure, and bringing machine learning models into production. You will have the opportunity to work across a variety of technical initiatives, including data pipelines, feature engineering, and complex decisioning systems.&amp;nbsp;We are looking for a strong engineer who enjoys solving complex technical problems, learning new technologies, and taking ownership of meaningful initiatives. Experience with Python and familiarity with machine learning, data engineering, or data science technologies are highly desirable.&lt;/p&gt;
+&lt;p&gt;&lt;span&gt;This is a fully remote position only open to candidates residing in Canada.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span&gt;&lt;br&gt;Our Core Technologies Include:&lt;br&gt;Java, Spring Boot, AWS, Python, Jenkins, ArgoCD, Grafana, Honeycomb, Sumologic, Databricks, Postgres, Redshift, Airflow, Kubernetes etc&lt;br&gt;&lt;br&gt;What You'll Do:&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span&gt;Design and develop complex applications using Java and Spring Boot and scale micro-services.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Build complex application software using modern continuous integration tools like JIRA/Git/Jenkins.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Maintain best practices for code hygiene and health, including test coverage and deployment.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Support a robust test framework and architecture, including integration with third parties.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Contribute to documentation of the system and help with trouble-shooting and problem solving.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Help maintain ML models, Underwriting and Fraud tools&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Integrate external API’s/data sources&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;span&gt;&lt;br&gt;What We Look For:&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span&gt;5+ years of software engineering experience&lt;/span&gt;&lt;span&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Bachelor's degree in Computer Science or related field.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Excellent design and Java programming experience&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Strong programming skills in Python&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Knowledge of unit testing methodologies.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;SQL and database programming expertise (Postgres, Redshift)&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Knowledge of Spring Boot, Hibernate, ORM frameworks.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Experience working on AWS and micro-services.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Experience with machine learning fundamentals, data science concepts, and relevant frameworks, libraries, and tools is highly desirable.&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;span&gt;&lt;br&gt;&lt;strong&gt;What We Offer You:&amp;nbsp;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span&gt;Competitive salary and stock option plan&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Paid coverage of medical, dental and vision insurance&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Flexible PTO&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;RRSP Matching Program&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Opportunities for professional growth and development&amp;nbsp;&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Paid parental leave&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span&gt;Health &amp;amp; wellness initiatives&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Tue, 08 Dec 2026 18:33:48 +0000</pubDate>
+      <expires_at>Thu, 07 Jan 2027 18:33:48 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning</guid>
+      <link>https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+<item>
+      
+      <title>Empresa 2: Senior Backend Engineer - Databases - Analytics | Canada | Remote</title>
+      <region>Anywhere in the World</region>
+      <country></country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0018/5675/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Canada (Remote)
+&lt;/p&gt;
+
+&lt;div class="content-intro"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at &lt;span&gt;&lt;a href="http://grafana.com"&gt;grafana.com&lt;/a&gt;&lt;/span&gt; and follow us on &lt;span&gt;&lt;a href="https://www.linkedin.com/company/grafana-labs/"&gt;LinkedIn&lt;/a&gt;&lt;/span&gt; and &lt;span&gt;&lt;a href="https://twitter.com/grafana"&gt;X&lt;/a&gt;&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.&lt;/p&gt;
+&lt;p&gt;You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;This is a remote opportunity, and we would be interested in applicants located in the US or Canada.&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;h4&gt;The Opportunity:&lt;/h4&gt;
+&lt;p&gt;At Grafana Labs, we build observability tools that help users understand, respond to, and improve their systems – regardless of scale, complexity, or tech stack. We recently started a skunkworks initiative with a mission to bring observability to the rest of the business. Our goal is to make Grafana the single best place where humans and AI agents understand and act on real-time data from across the enterprise. As part of this initiative, we are building an AI-native data intelligence system that gives agents reliable, governed access to enterprise context. This system helps agents retrieve the right data, metadata, definitions, lineage, quality signals, and institutional knowledge without every agent builder having to maintain their own brittle context files. The principle is simple: the context system retrieves, agents decide, and data teams maintain the intelligence.&lt;/p&gt;
+&lt;p&gt;The new team is a mix of seasoned Grafanistas and new hires. We operate with a high degree of autonomy and ownership, both as individuals and as a team. Engineers are empowered to make decisions, move quickly, and validate ideas early – while being supported by a deeply collaborative culture that values curiosity, feedback, and cross-functional partnership.&lt;/p&gt;
+&lt;p&gt;We’re looking for a Senior Software (Database) Engineer to help build the underlying storage system for our general purpose data platform. The database layer has both OLAP and OTLP capabilities to support classic analytics queries while also serving up freshly stored data. It embraces the separation of compute and storage and is designed to run on multiple cloud providers. This is an early-stage role on a high-autonomy team, so you should be comfortable working through ambiguity, making pragmatic architectural decisions, and building systems that can evolve from internal dogfooding to production-grade SaaS. As the team matures, there’s a broad opportunity to expand or redefine this role based on impact and initiative.&lt;/p&gt;
+&lt;h4&gt;What You'll Be Doing:&amp;nbsp;&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Take ownership over and build one or multiple parts of the database: Design, implement, test, and operate ingestion, query planning, distributed query execution, data formats, storage formats.&lt;/li&gt;
+&lt;li&gt;Create a scalable SaaS foundation: Help define and build the architecture for a multi-tenant database service, including tenant isolation, usage tracking, quotas, audit logs, background jobs, and reliable service boundaries.&lt;/li&gt;
+&lt;li&gt;Power agent-facing retrieval workflows: Build APIs and database interfaces that allow AI agents, MCP tools, CLIs, and internal applications to retrieve data quickly.&lt;/li&gt;
+&lt;li&gt;Work across product and infrastructure: Partner with the team to make practical tradeoffs between fast experimentation and long-term reliability, especially as the project moves from prototype to production.&lt;/li&gt;
+&lt;li&gt;Operate what you build: Instrument database services with metrics, logs, traces, alerts, and dashboards. Use observability tools to understand system behavior and improve reliability.&lt;/li&gt;
+&lt;li&gt;Contribute to technical direction: Help shape the architecture, service boundaries, storage choices, API contracts, deployment patterns, and engineering practices for a new product area.&lt;/li&gt;
+&lt;li&gt;Effective communication: You’ll be working in a highly dynamic and collaborative environment, so we need someone who can communicate effectively and contribute across teams.&lt;/li&gt;
+&lt;li&gt;Ownership and impact: Take full ownership of the database solutions you develop, ensuring they are not only innovative but also scalable, maintainable, and aligned with real user workflows.&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;What Makes You a Great Fit:&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Strong engineering skills: Solid experience building production-grade, user-facing software systems. You’re a self-starter, capable of tackling complex engineering problems and making design decisions with minimal supervision.&lt;/li&gt;
+&lt;li&gt;AI experience with a practical mindset: You’re familiar with AI technologies and frameworks, and you focus on delivering high-quality solutions that work in the real world, not just in theory.&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;Quick iteration and experimentation: You’re comfortable releasing prototypes, collecting feedback, and iterating with a pragmatic mindset.&lt;/li&gt;
+&lt;li&gt;Proven initiative: You take ownership and drive projects forward, pushing boundaries to find the most impactful solutions. You can deal with ambiguity and are able to define scope where things are loosely defined.&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;Collaborative attitude: You communicate effectively with your peers. You’re open to feedback, and you bring a solutions-oriented mindset to the table.&lt;/li&gt;
+&lt;li&gt;Experience with distributed systems, catalogs and table formats, query engines.&lt;/li&gt;
+&lt;li&gt;Mastery of a programming language like golang, C++, or Rust&lt;/li&gt;
+&lt;li&gt;Proven track record of delivering software that made it into production and is actively used by users.&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;Exposure to working in cloud-native environments (e.g., AWS, GCP, Azure).&lt;/li&gt;
+&lt;li&gt;Experience using observability tools to understand and troubleshoot system behavior.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Bonus Points for:&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Experience building distributed query engines.&lt;/li&gt;
+&lt;li&gt;Experience building data warehouses and/or data lakes.&lt;/li&gt;
+&lt;li&gt;Experience building tools for data engineering.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;How we work:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We are a remote-first team that meets regularly over video and does most of our work asynchronously, in writing. We value creativity, diverse perspectives, and clear communication. Tempo is relied upon by prominent global organizations to monitor critical applications and infrastructure, and we expect everyone on the team, including our Staff engineers, to contribute ideas that make it a more reliable, more useful, and more loved product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compensation &amp;amp; Rewards:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;In Canada, the Base compensation range for this role is $&lt;span&gt;164,490 - $197,389.&lt;/span&gt;&amp;nbsp;Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process. All of our roles include Restricted Stock Units (RSUs), giving every team member ownership in Grafana Labs' success. We believe in shared outcomes—RSUs help us stay aligned and invested as we scale globally.&lt;/p&gt;
+&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;&lt;div class="content-conclusion"&gt;&lt;div&gt;
+&lt;p&gt;&lt;em&gt;*Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market’s defined pay range &amp;amp; benefits at the beginning of the process.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why You’ll Thrive at Grafana Labs:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;100% Remote, Global Culture -&amp;nbsp;&lt;/strong&gt;As a remote-only company, we bring together talent from around the world, united by a culture of collaboration and shared purpose.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scaling Organization&lt;/strong&gt; – Tackle meaningful work in a high-growth, ever-evolving environment.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transparent Communication&lt;/strong&gt; – Expect open decision-making and regular company-wide updates.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Innovation-Driven&lt;/strong&gt; – Autonomy and support to ship great work and try new things.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open Source Roots&lt;/strong&gt; – Built on community-driven values that shape how we work.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Empowered Teams&lt;/strong&gt; – High trust, low ego culture that values outcomes over optics.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Career Growth Pathways&lt;/strong&gt; – Defined opportunities to grow and develop your career.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Approachable Leadership&lt;/strong&gt; – Transparent execs who are involved, visible, and human.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Passionate People&lt;/strong&gt; – Join a team of smart, supportive folks who care deeply about what they do.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;In-Person onboarding &lt;/strong&gt;- We want you to thrive from day 1 with your fellow new ‘Grafanistas’ to learn all about what we do and how we do it.&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Balance is Key&lt;/strong&gt; - We operate a global annual leave policy of 30 days per annum. 3 days of your annual leave entitlement are reserved for Grafana Shutdown Days to allow the team to really disconnect. &lt;em&gt;*We will comply with local legislation where applicable.&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Equal Opportunity Employer:&lt;/strong&gt; &lt;em&gt;Grafana Labs is an equal opportunities employer. We welcome applications from everyone regardless of race, colour, nationality, origin, caste, sex, gender reassignment identity or expression, sexual orientation, age, religion or belief, disability, veteran status, genetic information, pregnancy, maternity, marital, family or carer status, or any other characteristic which is protected by local law. We believe that equality and diversity build a strong organisation, and we work hard to ensure that is the foundation of our organisation as we grow.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openings.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;#LI-Remote&lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;For information about how your personal data is used once you’ve applied to a job, check out our &lt;a href="https://grafana.com/legal/applicant-and-candidate-privacy-policy/"&gt;privacy policy&lt;/a&gt;.&amp;nbsp;&lt;/em&gt;&lt;/div&gt;
+&lt;div&gt;&amp;nbsp;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Tue, 08 Dec 2026 18:32:26 +0000</pubDate>
+      <expires_at>Thu, 07 Jan 2027 18:32:26 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote</guid>
+      <link>https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+<item>
+      
+      <title>Empresa 3: Lakebase Sales Specialist, Nordics</title>
+      <region>Anywhere in the World</region>
+      <country></country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0171/6899/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Remote - Denmark
+&lt;/p&gt;
+
+&lt;p&gt;SLSQ327R349&lt;/p&gt;
+&lt;p&gt;Databricks is seeking a &lt;strong&gt;Lakebase Sales Specialist &lt;/strong&gt;to help customers modernise their operational data foundation with &lt;strong&gt;Databricks Lakebase&lt;/strong&gt;, our &lt;strong&gt;fully-managed Postgres&lt;/strong&gt; offering for &lt;strong&gt;intelligent applications&lt;/strong&gt;. This high-impact role sits within the Lakebase Go-To-Market team and partners closely with regional Account Executives to drive adoption of Lakebase with platform, application, and data teams.&lt;/p&gt;
+&lt;p&gt;Lakebase gives customers a unified, governed foundation for &lt;strong&gt;operational workloads&lt;/strong&gt; and &lt;strong&gt;AI-native applications&lt;/strong&gt;, helping them move away from a fragmented estate of point databases toward a modern, scalable, serverless Postgres service. If you want to be at the forefront of operational databases for AI and intelligent applications at one of the fastest-growing data and AI companies in the world, this is your opportunity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The impact you will have:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Drive new Lakebase revenue&lt;/strong&gt; by identifying, qualifying, and driving Lakebase activations and consumption within a defined territory, in partnership with regional Account Executives and the broader account team&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lead with outcomes&lt;/strong&gt; for key Lakebase personas, including &lt;strong&gt;platform teams and developers&lt;/strong&gt;, &lt;strong&gt;data teams&lt;/strong&gt;, and &lt;strong&gt;central IT,&lt;/strong&gt; articulating how Lakebase helps them ship features faster, simplify operational data architectures, and improve governance and cost efficiency&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sell the value of fully-managed Postgres for intelligent applications&lt;/strong&gt;, positioning Lakebase as the optimal choice for operational workloads that power real-time, AI-driven experiences&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Run complex sales cycles&lt;/strong&gt; from discovery and value hypothesis through commercial negotiation and close, navigating executive, technical, and line-of-business stakeholders&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Orchestrate proof-of-value and POCs&lt;/strong&gt; that validate Lakebase’s benefits for OLTP-style workloads, reverse ETL, and AI/ML-driven applications, in partnership with solution architects and specialists&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Compete and win&lt;/strong&gt; against legacy and cloud-native operational databases by leveraging our compete assets, benchmarks, and customer references&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Align to measurable business outcomes&lt;/strong&gt; such as performance, developer productivity, time-to-market for new features, cost reduction, and simplification of the operational data landscape&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Partner cross-functionally&lt;/strong&gt; with Product Management, Marketing, Customer Success, and Partner teams to shape territory plans, launch plays, and co-selling motions with key ISVs and GSIs&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Enable the field&lt;/strong&gt; by sharing Lakebase best practices, success stories, and sales motions with broader sales teams, helping scale Lakebase proficiency across the organisation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What success looks like in this role:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;This role requires the ability to operate across &lt;strong&gt;two key motions&lt;/strong&gt; simultaneously:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Establish top strategic focus accounts&lt;/strong&gt; by engaging application development teams to create net-new intelligent applications leveraging Lakebase&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Drive longer-term Postgres standardisation and migration&lt;/strong&gt; within Databricks' most strategic accounts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Success in this role requires strength in four areas:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Business ownership: &lt;/strong&gt;Operate at a business-unit level by tracking revenue, pipeline, and key observations, and by identifying areas needing additional focus or support.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Strategic account engagement: &lt;/strong&gt;Partner with account teams to engage priority accounts, driving strategic opportunities from initial engagement through successful outcomes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Field, account, &amp;amp; customer enablement: &lt;/strong&gt;Align customers and the field on the value of Lakebase by equipping AEs and SAs with the messaging and execution motions needed to confidently own accounts without specialist intervention.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Market voice and thought leadership:&lt;/strong&gt; Develop an internal and external presence, and by representing Databricks at key first- and third-party events.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The interview process is designed to evaluate candidates across all four of these dimensions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What we look for:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Relevant enterprise sales experience&lt;/strong&gt;, consistently exceeding quota in complex, multi-stakeholder deals&lt;/li&gt;
+&lt;li&gt;Proven success selling &lt;strong&gt;data platforms, operational databases (e.g., Postgres, MySQL, cloud-native DBaaS), or adjacent data/AI infrastructure&lt;/strong&gt; to technical buyers and business leaders&lt;/li&gt;
+&lt;li&gt;Strong understanding of &lt;strong&gt;modern data and application architectures&lt;/strong&gt;, including cloud-native services, microservices, event-driven systems, and how operational data underpins AI and analytics strategies&lt;/li&gt;
+&lt;li&gt;Ability to sell to both &lt;strong&gt;technical stakeholders&lt;/strong&gt; (developers, architects, data engineers) and &lt;strong&gt;business stakeholders&lt;/strong&gt; (product leaders, operations, line-of-business owners)&lt;/li&gt;
+&lt;li&gt;Demonstrated experience leading &lt;strong&gt;specialist or overlay motions&lt;/strong&gt;, working jointly with core Account Executives to create and progress opportunities&lt;/li&gt;
+&lt;li&gt;Executive presence with the ability to &lt;strong&gt;whiteboard architectures&lt;/strong&gt;, lead C-level conversations, and build trust with senior decision makers&lt;/li&gt;
+&lt;li&gt;Strong &lt;strong&gt;value selling&lt;/strong&gt; skills: adept at discovering pain, building a business case, and tying technical capabilities to clear, quantified outcomes&lt;/li&gt;
+&lt;li&gt;Excellent &lt;strong&gt;communication, storytelling, and negotiation&lt;/strong&gt; skills, with comfort presenting to both large and small audiences&lt;/li&gt;
+&lt;li&gt;Bachelor’s degree&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Experience selling &lt;strong&gt;Postgres, operational databases, OLTP workloads, or transactional cloud database services&lt;/strong&gt;, ideally within large or strategic accounts&lt;/li&gt;
+&lt;li&gt;Familiarity with &lt;strong&gt;data platforms, lakehouse architectures, and cloud ecosystems&lt;/strong&gt; (AWS, Azure, GCP), including how operational databases fit within broader data and AI strategies&lt;/li&gt;
+&lt;li&gt;Understanding of &lt;strong&gt;reverse ETL, real-time decisioning, and operational analytics&lt;/strong&gt; use cases, and how they drive value for customer-facing and internal applications&lt;/li&gt;
+&lt;li&gt;Exposure to &lt;strong&gt;AI-native and agent-driven applications&lt;/strong&gt; that depend on low-latency, highly scalable operational data services&lt;/li&gt;
+&lt;li&gt;Prior experience in a &lt;strong&gt;high-growth, category-creating environment&lt;/strong&gt;, helping shape new plays, messaging, and customer narratives&lt;/li&gt;
+&lt;li&gt;Experience collaborating with &lt;strong&gt;partners and ISVs&lt;/strong&gt; to drive joint pipeline and co-sell motions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;This description is intended to outline the core responsibilities and qualifications for the Lakebase Sales Specialist role. Actual responsibilities may evolve as the Lakebase product and go-to-market motions continue to grow and mature.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class="content-conclusion"&gt;&lt;p&gt;&lt;strong&gt;About Databricks&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span&gt;Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on &lt;a href="https://www.linkedin.com/company/databricks"&gt;LinkedIn&lt;/a&gt;, &lt;a href="https://x.com/databricks"&gt;X&lt;/a&gt;, &lt;a href="https://www.youtube.com/@Databricks"&gt;YouTube&lt;/a&gt;, and &lt;a href="https://www.instagram.com/databricksinc/?hl=en"&gt;Instagram&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Benefits&lt;br&gt;&lt;br&gt;&lt;/strong&gt;&lt;/span&gt;At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click &lt;a href="https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"&gt;here&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Our Commitment to Diversity and Inclusion&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compliance&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;span&gt;If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/databricks-lakebase-sales-specialist-nordics?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/databricks-lakebase-sales-specialist-nordics?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Thu, 26 Nov 2026 06:01:01 +0000</pubDate>
+      <expires_at>Sat, 26 Dec 2026 06:01:01 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/databricks-lakebase-sales-specialist-nordics</guid>
+      <link>https://weworkremotely.com/remote-jobs/databricks-lakebase-sales-specialist-nordics?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+<item>
+      
+      <title>Empresa 4: Senior Software Engineer (Colombia)</title>
+      <region>Anywhere in the World</region>
+      <country>🇨🇴 Colombia</country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0171/6823/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Colombia, Remote
+&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About Sezzle:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compensation&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;For this senior development role, with 8+ years of experience, the compensation range is &lt;strong&gt;$5,000 - $9,500 &lt;/strong&gt;&amp;nbsp;USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About the Role:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement.&lt;br&gt;&lt;br&gt;As a Senior Software Engineer with Sezzle, you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well.&lt;/p&gt;
+&lt;p&gt;In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates.&lt;/p&gt;
+&lt;p&gt;This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle, enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Interview Process&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Application submitted (you are here)&lt;/li&gt;
+&lt;li&gt;Wonderlic test (30-40 min)&lt;/li&gt;
+&lt;li&gt;Interview with recruiters (30 min)&lt;/li&gt;
+&lt;li&gt;Coding assessment (~1.5 hours)&lt;/li&gt;
+&lt;li&gt;Interview with engineers (1 hour)&lt;/li&gt;
+&lt;li&gt;Interview with engineering leadership (30-45 min)&lt;/li&gt;
+&lt;li&gt;Offer!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What You'll Do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Design software applications and features in Golang and React&lt;/li&gt;
+&lt;li&gt;Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly&lt;/li&gt;
+&lt;li&gt;Coordinate with internal company stakeholders to design market winning products&lt;/li&gt;
+&lt;li&gt;Develop and collect metrics to drive continuous improvement of existing products&lt;/li&gt;
+&lt;li&gt;Deliver high quality features which can be tested and adheres to reporting standards&lt;/li&gt;
+&lt;li&gt;As needed, lead small development teams to bring a project to market&lt;/li&gt;
+&lt;li&gt;Mentor other engineering teammates to help elevate their experience and knowledge&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What We Look For:&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;At least 7 years of full-stack software engineering experience&lt;/li&gt;
+&lt;li&gt;Experience bringing new ideas and building consensus on the path forward&lt;/li&gt;
+&lt;li&gt;Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language.&lt;/li&gt;
+&lt;li&gt;Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka&lt;/li&gt;
+&lt;li&gt;Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.&lt;/li&gt;
+&lt;li class="font-claude-response-body whitespace-normal break-words pl-2"&gt;Bachelor's degree in Computer Science, Engineering, or a related technical field.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Preferred Knowledge and Skills:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Experience with SQL based RDMS through an ORM tool&lt;/li&gt;
+&lt;li&gt;Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and alerting.&lt;/li&gt;
+&lt;li&gt;DevOps experience with CI/CD pipelines&lt;/li&gt;
+&lt;li&gt;Familiarity with containerized micro-service architecture deployed with Kubernetes on AWS&lt;/li&gt;
+&lt;li&gt;Demonstrated history of delivering commercial APIs and web applications&lt;/li&gt;
+&lt;li&gt;A clear record of getting products to market and prioritizing solutions and improvements based on stakeholder/customer feedback.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;About You:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;You have relentlessly high standards&lt;/strong&gt; - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You’re not bound by convention&lt;/strong&gt; - your success—and much of the fun—lies in developing new ways to do things&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You need action&lt;/strong&gt; - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You earn trust&lt;/strong&gt; - you listen attentively, speak candidly, and treat others respectfully.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You have backbone; disagree, then commit &lt;/strong&gt;- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You deliver results &lt;/strong&gt;- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Sezzle’s Technology Stack:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Languages: &lt;/strong&gt;Golang, Typescript, Python&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frontend: &lt;/strong&gt;Typescript - React and React Native&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend: &lt;/strong&gt;Golang&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Database: &lt;/strong&gt;MySQL, Postgres, Elasticsearch&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DevOps &amp;amp; Cloud: &lt;/strong&gt;AWS, Kubernetes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Version Control: &lt;/strong&gt;Git&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CI/CD: &lt;/strong&gt;Gitlab&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Testing: &lt;/strong&gt;Developer-driven, focus on automated unit, integration, and end-to-end tests&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sezzle&lt;/strong&gt; is focused on using open source, and we build what we can before buying!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What Makes Working at Sezzle Awesome?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;#Li-remote #Full-time&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Tue, 08 Dec 2026 06:04:20 +0000</pubDate>
+      <expires_at>Thu, 07 Jan 2027 06:04:20 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia</guid>
+      <link>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+<item>
+      
+      <title>Empresa 5: Senior Software Engineer (Chile)</title>
+      <region>Anywhere in the World</region>
+      <country>🇨🇱 Chile</country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0171/6823/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Chile, Remote
+&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About Sezzle:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compensation&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;For this senior development role, with 8+ years of experience, the compensation range is &lt;strong&gt;$5,000 - $9,500 &lt;/strong&gt;&amp;nbsp;USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About the Role:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement.&lt;br&gt;&lt;br&gt;As a Senior Software Engineer with Sezzle, you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well.&lt;/p&gt;
+&lt;p&gt;In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates.&lt;/p&gt;
+&lt;p&gt;This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle, enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Interview Process&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Application submitted (you are here)&lt;/li&gt;
+&lt;li&gt;Wonderlic test (30-40 min)&lt;/li&gt;
+&lt;li&gt;Interview with recruiters (30 min)&lt;/li&gt;
+&lt;li&gt;Coding assessment (~1.5 hours)&lt;/li&gt;
+&lt;li&gt;Interview with engineers (1 hour)&lt;/li&gt;
+&lt;li&gt;Interview with engineering leadership (30-45 min)&lt;/li&gt;
+&lt;li&gt;Offer!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What You'll Do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Design software applications and features in Golang and React&lt;/li&gt;
+&lt;li&gt;Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly&lt;/li&gt;
+&lt;li&gt;Coordinate with internal company stakeholders to design market winning products&lt;/li&gt;
+&lt;li&gt;Develop and collect metrics to drive continuous improvement of existing products&lt;/li&gt;
+&lt;li&gt;Deliver high quality features which can be tested and adheres to reporting standards&lt;/li&gt;
+&lt;li&gt;As needed, lead small development teams to bring a project to market&lt;/li&gt;
+&lt;li&gt;Mentor other engineering teammates to help elevate their experience and knowledge&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What We Look For:&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;At least 7 years of full-stack software engineering experience&lt;/li&gt;
+&lt;li&gt;Experience bringing new ideas and building consensus on the path forward&lt;/li&gt;
+&lt;li&gt;Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language.&lt;/li&gt;
+&lt;li&gt;Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka&lt;/li&gt;
+&lt;li&gt;Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.&lt;/li&gt;
+&lt;li class="font-claude-response-body whitespace-normal break-words pl-2"&gt;Bachelor's degree in Computer Science, Engineering, or a related technical field.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Preferred Knowledge and Skills:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Experience with SQL based RDMS through an ORM tool&lt;/li&gt;
+&lt;li&gt;Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and alerting.&lt;/li&gt;
+&lt;li&gt;DevOps experience with CI/CD pipelines&lt;/li&gt;
+&lt;li&gt;Familiarity with containerized micro-service architecture deployed with Kubernetes on AWS&lt;/li&gt;
+&lt;li&gt;Demonstrated history of delivering commercial APIs and web applications&lt;/li&gt;
+&lt;li&gt;A clear record of getting products to market and prioritizing solutions and improvements based on stakeholder/customer feedback.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;About You:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;You have relentlessly high standards&lt;/strong&gt; - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You’re not bound by convention&lt;/strong&gt; - your success—and much of the fun—lies in developing new ways to do things&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You need action&lt;/strong&gt; - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You earn trust&lt;/strong&gt; - you listen attentively, speak candidly, and treat others respectfully.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You have backbone; disagree, then commit &lt;/strong&gt;- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You deliver results &lt;/strong&gt;- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Sezzle’s Technology Stack:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Languages: &lt;/strong&gt;Golang, Typescript, Python&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frontend: &lt;/strong&gt;Typescript - React and React Native&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend: &lt;/strong&gt;Golang&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Database: &lt;/strong&gt;MySQL, Postgres, Elasticsearch&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DevOps &amp;amp; Cloud: &lt;/strong&gt;AWS, Kubernetes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Version Control: &lt;/strong&gt;Git&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CI/CD: &lt;/strong&gt;Gitlab&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Testing: &lt;/strong&gt;Developer-driven, focus on automated unit, integration, and end-to-end tests&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sezzle&lt;/strong&gt; is focused on using open source, and we build what we can before buying!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What Makes Working at Sezzle Awesome?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;#Li-remote #Full-time&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Tue, 08 Dec 2026 06:04:09 +0000</pubDate>
+      <expires_at>Thu, 07 Jan 2027 06:04:09 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile</guid>
+      <link>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+<item>
+      
+      <title>Empresa 6: Senior Software Engineer (Brazil)</title>
+      <region>Anywhere in the World</region>
+      <country>🇧🇷 Brazil</country>
+      <state></state>
+      <skills></skills>
+      <category>Back-End Programming</category>
+      <type>Full-Time</type>
+      <description>&lt;img src="https://we-work-remotely.imgix.net/logos/0171/6823/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress" /&gt;
+
+&lt;p&gt;
+  &lt;strong&gt;Headquarters:&lt;/strong&gt; Brazil, Remote
+&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About Sezzle:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Compensation&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;For this senior development role, with 8+ years of experience, the compensation range is &lt;strong&gt;$5,000 - $9,500 &lt;/strong&gt;&amp;nbsp;USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;About the Role:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement.&lt;br&gt;&lt;br&gt;As a Senior Software Engineer with Sezzle, you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well.&lt;/p&gt;
+&lt;p&gt;In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates.&lt;/p&gt;
+&lt;p&gt;This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle, enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Interview Process&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Application submitted (you are here)&lt;/li&gt;
+&lt;li&gt;Wonderlic test (30-40 min)&lt;/li&gt;
+&lt;li&gt;Interview with recruiters (30 min)&lt;/li&gt;
+&lt;li&gt;Coding assessment (~1.5 hours)&lt;/li&gt;
+&lt;li&gt;Interview with engineers (1 hour)&lt;/li&gt;
+&lt;li&gt;Interview with engineering leadership (30-45 min)&lt;/li&gt;
+&lt;li&gt;Offer!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What You'll Do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Design software applications and features in Golang and React&lt;/li&gt;
+&lt;li&gt;Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly&lt;/li&gt;
+&lt;li&gt;Coordinate with internal company stakeholders to design market winning products&lt;/li&gt;
+&lt;li&gt;Develop and collect metrics to drive continuous improvement of existing products&lt;/li&gt;
+&lt;li&gt;Deliver high quality features which can be tested and adheres to reporting standards&lt;/li&gt;
+&lt;li&gt;As needed, lead small development teams to bring a project to market&lt;/li&gt;
+&lt;li&gt;Mentor other engineering teammates to help elevate their experience and knowledge&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What We Look For:&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;At least 7 years of full-stack software engineering experience&lt;/li&gt;
+&lt;li&gt;Experience bringing new ideas and building consensus on the path forward&lt;/li&gt;
+&lt;li&gt;Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language.&lt;/li&gt;
+&lt;li&gt;Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka&lt;/li&gt;
+&lt;li&gt;Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.&lt;/li&gt;
+&lt;li class="font-claude-response-body whitespace-normal break-words pl-2"&gt;Bachelor's degree in Computer Science, Engineering, or a related technical field.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Preferred Knowledge and Skills:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Experience with SQL based RDMS through an ORM tool&lt;/li&gt;
+&lt;li&gt;Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and alerting.&lt;/li&gt;
+&lt;li&gt;DevOps experience with CI/CD pipelines&lt;/li&gt;
+&lt;li&gt;Familiarity with containerized micro-service architecture deployed with Kubernetes on AWS&lt;/li&gt;
+&lt;li&gt;Demonstrated history of delivering commercial APIs and web applications&lt;/li&gt;
+&lt;li&gt;A clear record of getting products to market and prioritizing solutions and improvements based on stakeholder/customer feedback.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;About You:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;You have relentlessly high standards&lt;/strong&gt; - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You’re not bound by convention&lt;/strong&gt; - your success—and much of the fun—lies in developing new ways to do things&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You need action&lt;/strong&gt; - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You earn trust&lt;/strong&gt; - you listen attentively, speak candidly, and treat others respectfully.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You have backbone; disagree, then commit &lt;/strong&gt;- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;You deliver results &lt;/strong&gt;- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Sezzle’s Technology Stack:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Languages: &lt;/strong&gt;Golang, Typescript, Python&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frontend: &lt;/strong&gt;Typescript - React and React Native&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend: &lt;/strong&gt;Golang&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Database: &lt;/strong&gt;MySQL, Postgres, Elasticsearch&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DevOps &amp;amp; Cloud: &lt;/strong&gt;AWS, Kubernetes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Version Control: &lt;/strong&gt;Git&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CI/CD: &lt;/strong&gt;Gitlab&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Testing: &lt;/strong&gt;Developer-driven, focus on automated unit, integration, and end-to-end tests&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sezzle&lt;/strong&gt; is focused on using open source, and we build what we can before buying!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What Makes Working at Sezzle Awesome?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;#Li-remote #Full-time&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;To apply:&lt;/strong&gt; &lt;a href="https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs"&gt;https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs&lt;/a&gt;&lt;/p&gt;
+</description>
+      <pubDate>Mon, 07 Dec 2026 18:34:27 +0000</pubDate>
+      <expires_at>Wed, 06 Jan 2027 18:34:27 +0000</expires_at>
+      <guid>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil</guid>
+      <link>https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link>
+    </item>
+</channel>
+</rss>
