@@ -176,7 +176,8 @@ def test_himalayas_fixture(cfg):
     # salaryPeriod 'annual' por padrão, sem valor: não vira salário
     assert all(j["currency"] is None for j in jobs if not j["salary_min"] and not j["salary_max"])
     assert sum(prefilter(j, cfg) for j in jobs) == 3
-    assert himalayas.regions_from_restrictions([]) == ["Worldwide"]
+    from vagas.normalize import regions_from_countries
+    assert regions_from_countries([]) == ["Worldwide"]
     assert himalayas.expired({"expiryDate": "100"}) and not himalayas.expired({"expiryDate": None})
 
 
@@ -194,3 +195,19 @@ def test_ashby_fixture():
     hidden = {"shouldDisplayCompensationOnJobPostings": False, "compensation": {"summaryComponents": [
         {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 1, "maxValue": 2}]}}
     assert ats._ashby_salary(hidden) == {}  # salário que não aparece no anúncio não entra
+
+
+def test_jobicy_fixture():
+    from vagas.sources import jobicy
+    jobs = {j["location"]: j for j in (jobicy.normalize(x) for x in load_fixture("jobicy.json")["jobs"])}
+    for j in jobs.values():
+        _check_schema(j)
+        assert j["modalidade"] == "remoto" and j["url"].startswith("https://jobicy.com/jobs/")  # link para a fonte
+        assert j["posted_at"].startswith("2026-")
+    assert jobs["Brazil"]["regioes_aceitas"] == ["Brazil"]
+    assert jobs["Argentina,  Brazil,  Singapore"]["regioes_aceitas"] == ["LATAM"]
+    assert jobs["LATAM,  Canada,  USA"]["regioes_aceitas"] == ["LATAM", "USA", "Canada"]
+    assert jobs["Anywhere"]["regioes_aceitas"] == ["Anywhere"]
+    s = jobs["LATAM,  Canada,  USA"]
+    assert (s["salary_min"], s["salary_max"], s["currency"], s["period"]) == (165000, 227000, "USD", "year")
+    assert jobs["Brazil"]["salary_min"] is None and jobs["Brazil"]["currency"] is None

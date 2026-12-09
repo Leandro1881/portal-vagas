@@ -144,11 +144,30 @@ Lido em 2026-12-09.
   `expira_por_ausencia: false`.
 - **Salário:** `salaryPeriod` vem "annual" por padrão mesmo sem salário. Só usamos quando há valor e `currency`.
 
+**Jobicy.** Usa `GET https://jobicy.com/api/jobs?count=100&geo=latam,brazil`. Segue o `nextCursor` por até 3
+páginas. Lido em 2026-12-09.
+- **Documentação** (https://jobicy.com/jobs-rss-feed e https://github.com/Jobicy/remote-jobs-api):
+  - API pública, sem chave;
+  - limite de 30 req/s por IP;
+  - "Start a new automated pass no more than once per hour";
+  - "Avoid scheduling cron jobs at minute 00".
+- **Termos** (https://jobicy.com/terms):
+  - §7.2(e) proíbe scraping "other than via our official API under its terms";
+  - o Fair Use pede "Clearly credit Jobicy as the original source" e que os links de candidatura apontem para a
+    vaga no Jobicy.
+- **Como cumprimos:**
+  - a URL da vaga é a `url` do Jobicy e o card mostra "Fonte: Jobicy";
+  - o cache nunca fica abaixo de 1 h, nem no `--forcar`;
+  - o cron do Actions roda no minuto 17.
+- **robots.txt:** não bloqueia `/api/jobs`.
+- **Expiração:** a API só devolve vagas dos últimos 7 dias. Por isso `expira_por_ausencia: false`.
+- **Rendimento:** no primeiro teste, 248 vagas e 3 de dados, todas restritas a México ou Argentina. A fonte fica
+  ligada para pegar vagas LATAM e Brasil quando aparecerem.
+
 ### Lidas e não ligadas (2026-12-09)
 
 | Fonte | O que encontramos |
 |---|---|
-| Jobicy | A API pública (`/api/jobs`) é permitida com crédito e link para a vaga, com no máximo 1 coleta por hora. Só devolve vagas dos últimos 7 dias. No teste com `geo=latam,brazil`, só 2 de 200 vagas eram de dados. Pode ser ligada depois. |
 | RemoteOK | A API (`/api`) exige link de volta sem `nofollow` e citar "Remote OK" como fonte. No teste, 0 de 100 vagas eram de dados. |
 
 ### Descartadas
@@ -205,7 +224,7 @@ da própria empresa.
 - O `.gitignore` exclui `data/`, `.cache/`, `.env`, `*.pdf` e `*.docx`.
 - O status das vagas (salvar, aplicada, descartada) fica só no `localStorage` do navegador.
 
-## Agendamento diário (09:00 BRT)
+## Agendamento diário (09:00 local, 09:17 no Actions)
 
 Há duas opções. Escolha **uma**: rodar as duas duplica as chamadas às APIs.
 
@@ -236,7 +255,7 @@ O site fica em `site/index.html`. Abra o arquivo direto no navegador.
 
 ### b) GitHub Actions + GitHub Pages
 
-O workflow é [.github/workflows/daily.yml](.github/workflows/daily.yml). Ele roda às 12:00 UTC (09:00 BRT) e também
+O workflow é [.github/workflows/daily.yml](.github/workflows/daily.yml). Ele roda às 12:17 UTC (09:17 BRT) e também
 tem o botão **Run workflow** para rodar na hora. A cada execução ele:
 1. roda os testes;
 2. coleta e gera o site;
@@ -256,7 +275,7 @@ Outros detalhes:
 - **Histórico:** o SQLite e o cache HTTP persistem entre execuções pelo cache do Actions. Se ninguém usar o cache por
   7 dias, ele expira e o histórico recomeça, com todas as vagas aparecendo como novas.
 - **Relatório:** cada execução publica o relatório como artifact, guardado por 14 dias.
-- **Agenda:** o cron do Actions pode atrasar alguns minutos em horários de pico.
+- **Agenda:** roda às 09:17 BRT (`17 12 * * *`), fora do minuto 00, como o Jobicy pede. O cron do Actions pode atrasar alguns minutos em horários de pico.
 
 ## Atualizar na mão (botão ↻ Atualizar)
 

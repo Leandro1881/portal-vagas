@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import time
 
-from ..normalize import html_to_text, infer_regions, infer_seniority, make_job, to_iso
+from ..normalize import html_to_text, infer_seniority, make_job, regions_from_countries, to_iso
 
 NAME = "himalayas"
 LABEL = "Himalayas"
@@ -21,15 +21,6 @@ API = "https://himalayas.app/jobs/api/search"
 _PERIOD = {"annual": "year", "monthly": "month", "hourly": "hour"}
 _SENIORITY = {"Entry-level": "junior", "Mid-level": "pleno", "Senior": "senior", "Manager": "gestao",
               "Director": "gestao", "Executive": "gestao"}
-
-
-def regions_from_restrictions(restr: list[str] | None) -> list[str] | None:
-    """Lista vazia = aberta a qualquer país. Brasil + 2 ou mais países = vaga regional (LATAM)."""
-    if not restr:
-        return ["Worldwide"]
-    if "Brazil" in restr and len(restr) >= 3:
-        return ["LATAM"]
-    return infer_regions(", ".join(restr))
 
 
 def normalize(j: dict) -> dict:
@@ -47,7 +38,7 @@ def normalize(j: dict) -> dict:
     return make_job(
         source=NAME, source_job_id=j.get("guid") or j.get("applicationLink"), title=title,
         company=j.get("companyName"), location=location, is_remote=True, modalidade="remoto",
-        regioes_aceitas=regions_from_restrictions(restr), seniority_inferida=infer_seniority(title, hint),
+        regioes_aceitas=regions_from_countries(restr), seniority_inferida=infer_seniority(title, hint),
         salary_min=sal.get("salary_min"), salary_max=sal.get("salary_max"), currency=sal.get("currency"),
         period=sal.get("period"), salary_raw=sal.get("salary_raw"), posted_at=to_iso(j.get("pubDate")),
         url=j.get("applicationLink") or j.get("guid"), description=html_to_text(j.get("description")),

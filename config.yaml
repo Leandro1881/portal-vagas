@@ -46,6 +46,12 @@ fontes:
     country: BR              # a API inclui também as vagas abertas ao mundo todo
     cache_ttl_h: 6
     expira_por_ausencia: false  # só a página 1 de cada busca (robots.txt bloqueia &page=): sumir não é fechar
+  jobicy:
+    enabled: true            # termos lidos em 2026-12-09: crédito + link para a vaga; no máximo 1 coleta por hora
+    geo: latam,brazil
+    max_pages: 3             # 100 vagas por página, seguindo o nextCursor
+    cache_ttl_h: 6           # o código nunca usa menos de 1 h, nem no --forcar
+    expira_por_ausencia: false  # a API só devolve vagas dos últimos 7 dias
 
 titulos:
   # termo -> pontos de título (0..peso de título). Busca sem acento e sem diferenciar maiúsculas.

@@ -87,6 +87,17 @@ def infer_regions_with_title(location: str | None, title: str | None, *extra: st
     return infer_regions(location, *extra) or infer_regions(title)
 
 
+def regions_from_countries(countries: list[str] | None) -> list[str] | None:
+    """Lista de países aceitos (Himalayas, Jobicy). Vazia = aberta a qualquer país.
+    Brasil junto com 2 ou mais países = vaga regional/global aberta ao Brasil -> LATAM."""
+    countries = [c.strip() for c in countries or [] if c and c.strip()]
+    if not countries:
+        return ["Worldwide"]
+    if "Brazil" in countries and len(countries) >= 3:
+        return ["LATAM"]
+    return infer_regions(", ".join(countries))
+
+
 def infer_regions(*locations: str | None) -> list[str] | None:
     text = " | ".join(fold(x) for x in locations if x)
     if not text:

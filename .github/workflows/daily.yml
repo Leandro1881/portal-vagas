@@ -2,7 +2,7 @@ name: coleta-diaria
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # 12:00 UTC = 09:00 BRT (UTC-3, sem horário de verão)
+    - cron: "17 12 * * *"  # 12:17 UTC = 09:17 BRT. Fora do minuto 00, como o Jobicy pede (e o GitHub recomenda)
   workflow_dispatch: {}     # botão "Run workflow" para rodar na hora
 
 permissions:
