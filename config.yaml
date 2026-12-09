@@ -150,7 +150,7 @@ expiracao:
 
 site:
   saida: site/index.html
-  github_repo: ""            # ex.: usuario/portal-vagas (no GitHub Actions é detectado sozinho)
+  github_repo: "Leandro1881/portal-vagas"  # no GitHub Actions é detectado sozinho
   dias_expiradas_visiveis: 14
 
 notificacao:
