@@ -2,8 +2,21 @@
 from __future__ import annotations
 
 import re
+from datetime import datetime, timezone
 
 from .normalize import fold, is_hybrid_sp
+
+
+def age_days(posted_at: str | None, now: datetime | None = None) -> int | None:
+    if not posted_at:
+        return None
+    try:
+        dt = datetime.fromisoformat(posted_at)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return ((now or datetime.now(timezone.utc)) - dt).days
 
 
 def _rx(term: str) -> re.Pattern:
@@ -77,6 +90,10 @@ def trilha_check(job: dict, name: str, tcfg: dict, cfg: dict) -> tuple[bool, str
     missing = [s for s in tcfg.get("stack_obrigatoria") or [] if s not in tags]
     if missing:
         return False, f"sem stack obrigatória: {', '.join(missing)}"
+    max_age = tcfg.get("idade_maxima_dias", cfg.get("idade_maxima_dias"))
+    age = age_days(job.get("posted_at"))
+    if max_age and age is not None and age > max_age:
+        return False, f"anúncio antigo: {age} dias"
     if salary_meets(job, tcfg.get("salario_minimo")) is False:
         return False, "salário abaixo do mínimo"
     if (job.get("score") or 0) < tcfg.get("nota_minima", 0):

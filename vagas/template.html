@@ -263,6 +263,9 @@ function card(j){
   var chips = [];
   if (j.status === "expirada") chips.push("<span class='chip bad'>expirada</span>");
   else if (isNew24(j)) chips.push("<span class='chip new'>nova</span>");
+  var ageD = j.posted_at ? Math.floor((Date.now() - new Date(j.posted_at).getTime()) / 864e5) : null;
+  if (ageD != null && DATA.selo_antiga_dias && ageD > DATA.selo_antiga_dias)
+    chips.push("<span class='chip warn' title='Anúncio publicado há " + ageD + " dias: pode ser vaga contínua (banco de talentos)'>antiga · " + (ageD >= 60 ? Math.round(ageD / 30) + " meses" : ageD + " dias") + "</span>");
   (j.trilhas || []).forEach(function(t){ chips.push("<span class=chip>" + esc(t) + "</span>"); });
   if (j.modalidade) chips.push("<span class=chip>" + esc(MOD[j.modalidade] || j.modalidade) + "</span>");
   if (j.seniority_inferida) chips.push("<span class=chip>" + esc(SEN[j.seniority_inferida] || j.seniority_inferida) + "</span>");

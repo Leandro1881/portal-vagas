@@ -58,6 +58,10 @@ titulos:
 
 regioes_aceitas: [Brazil, LATAM, Americas, Worldwide, Anywhere]
 aceitar_regiao_desconhecida: false   # vaga remota sem região informada fica fora das trilhas
+# Anúncio publicado há mais que isso sai das trilhas (vagas 'evergreen' / banco de talentos).
+# Sem data de publicação: não exclui. null desliga o filtro.
+idade_maxima_dias: 180
+idade_selo_antiga_dias: 60          # só visual: selo 'antiga' no card
 
 trilhas:
   ae_gringa:

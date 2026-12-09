@@ -102,3 +102,14 @@ def test_salario_alvo(cfg, profile, make):
     hi, _ = score_job(make(salary_max=6000, currency="USD", period="month"), cfg2, s, l)
     lo, _ = score_job(make(salary_max=4000, currency="USD", period="month"), cfg2, s, l)
     assert hi - lo == 10
+
+
+def test_anuncio_antigo_sai_das_trilhas(cfg, profile, make):
+    from datetime import datetime, timedelta, timezone
+    iso = lambda d: (datetime.now(timezone.utc) - timedelta(days=d)).isoformat(timespec="seconds")
+    assert _trilhas(make(posted_at=iso(30)), cfg, profile) == ["ae_nacional"]
+    assert _trilhas(make(posted_at=iso(cfg["idade_maxima_dias"] + 1)), cfg, profile) == []
+    assert _trilhas(make(posted_at="2022-07-26T22:26:30+00:00"), cfg, profile) == []   # caso real (Lever createdAt)
+    assert _trilhas(make(posted_at=None), cfg, profile) == ["ae_nacional"]             # sem data: não exclui
+    cfg_off = {**cfg, "idade_maxima_dias": None}
+    assert _trilhas(make(posted_at="2022-07-26T22:26:30+00:00"), cfg_off, profile) == ["ae_nacional"]

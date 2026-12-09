@@ -28,6 +28,7 @@ def build_payload(jobs: list[dict], cfg: dict, generated_at: str, run_summary: d
         "trilhas": {k: v.get("descricao", k) for k, v in cfg["trilhas"].items()},
         "run": run_summary,
         "atualizar_url": workflow_url(cfg),
+        "selo_antiga_dias": cfg.get("idade_selo_antiga_dias", 60),
         "jobs": [{k: j.get(k) for k in SITE_FIELDS} for j in jobs],
     }
 
