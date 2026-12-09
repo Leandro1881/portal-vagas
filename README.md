@@ -210,6 +210,22 @@ Outros detalhes:
 - **Relatório:** cada execução publica o relatório como artifact, guardado por 14 dias.
 - **Agenda:** o cron do Actions pode atrasar alguns minutos em horários de pico.
 
+## Atualizar na mão (botão ↻ Atualizar)
+
+O portal tem um botão **↻ Atualizar** no topo. O que ele faz depende de onde a página está aberta:
+
+- **Online (GitHub Pages):** abre a página do workflow no GitHub. Lá, clique em **Run workflow** e depois no botão verde
+  **Run workflow** (precisa estar logado). Em cerca de 3 minutos o site é republicado; então use **Recarregar página**.
+  A página não dispara o workflow sozinha porque isso exigiria um token do GitHub dentro de um site público.
+- **Local (arquivo no PC):** mostra o atalho [scripts/atualizar_agora.cmd](scripts/atualizar_agora.cmd). Dois cliques nele
+  coletam as vagas na hora (1 a 3 min) e reabrem o site.
+
+A atualização manual (`python -m vagas.run --forcar`, usada pelos dois caminhos) ignora o cache HTTP de 6h. A exceção
+é a Remotive (`respeitar_cache_sempre: true`), que pede no máximo 4 chamadas por dia.
+
+A URL do workflow é detectada sozinha no GitHub Actions (`GITHUB_REPOSITORY`). Para a cópia local também mostrar o
+link do site online, preencha `site.github_repo` no `config.yaml` (ex.: `usuario/portal-vagas`).
+
 ## Notificação (opcional, desligada)
 
 Avisa sobre vagas **novas** com nota ≥ 80 em alguma trilha. Para ligar, mude `notificacao.enabled: true` no

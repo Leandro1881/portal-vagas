@@ -14,6 +14,7 @@ fontes:
     category: data           # hoje a API pública ignora o filtro e devolve só ~15 vagas recentes
     cache_ttl_h: 6           # a Remotive pede no máximo 4 chamadas/dia
     expira_por_ausencia: false  # a API só mostra as ~15 últimas: sumir dela não significa vaga fechada
+    respeitar_cache_sempre: true  # mesmo no --forcar (limite de 4 chamadas/dia)
   getonboard:
     enabled: true
     queries: ["analytics engineer", "data engineer", "engenheiro de dados", "ingeniero de datos"]
@@ -145,6 +146,7 @@ expiracao:
 
 site:
   saida: site/index.html
+  github_repo: ""            # ex.: usuario/portal-vagas (no GitHub Actions é detectado sozinho)
   dias_expiradas_visiveis: 14
 
 notificacao:

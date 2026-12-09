@@ -77,6 +77,11 @@ button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink
 .empty{text-align:center;color:var(--muted);padding:40px 10px}
 footer{color:var(--muted);font-size:12px;padding:20px 12px 40px;max-width:1100px;margin:0 auto}
 footer ul{padding-left:18px}
+.notice{position:fixed;left:12px;right:12px;bottom:12px;z-index:10;max-width:560px;margin:0 auto;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:none}
+.notice.show{display:block}
+.notice p{margin:0 0 8px}
+.notice code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:13px}
+.notice .row{justify-content:flex-end}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (min-width:720px){
   .grid{grid-template-columns:repeat(3,1fr)}
@@ -88,6 +93,7 @@ footer ul{padding-left:18px}
 <body>
 <header>
   <h1>Vagas AE &amp; DE <small id="sub"></small></h1>
+  <button class="btn" id="refresh" type="button" title="Buscar vagas novas agora">↻ Atualizar</button>
   <button class="btn" id="theme" type="button" aria-label="Alternar tema claro/escuro">◐</button>
 </header>
 <div class="wrap">
@@ -133,6 +139,11 @@ footer ul{padding-left:18px}
   <p id="runInfo"></p>
   <p>Status (salvar, aplicada, descartada) fica só neste navegador (localStorage).</p>
 </footer>
+<div class="notice" id="notice" role="dialog" aria-live="polite" aria-labelledby="noticeTitle">
+  <p><b id="noticeTitle">Atualizar agora</b></p>
+  <div id="noticeBody"></div>
+  <div class="row"><button class="btn" type="button" id="reload">Recarregar página</button><button class="btn" type="button" id="noticeClose">Fechar</button></div>
+</div>
 <script id="data" type="application/json">/*__DATA__*/{}</script>
 <script>
 (function(){
@@ -306,6 +317,25 @@ $("csv").addEventListener("click", function(){
   var dt = new Date(), p2 = function(n){return (n < 10 ? "0" : "") + n;};
   a.download = "vagas-" + dt.getFullYear() + "-" + p2(dt.getMonth() + 1) + "-" + p2(dt.getDate()) + ".csv"; document.body.appendChild(a); a.click();
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 0);
+});
+
+// ---------- botão Atualizar ----------
+function showNotice(html){ $("noticeBody").innerHTML = html; $("notice").classList.add("show"); }
+$("noticeClose").addEventListener("click", function(){ $("notice").classList.remove("show"); });
+$("reload").addEventListener("click", function(){ location.reload(); });
+$("refresh").addEventListener("click", function(){
+  var url = DATA.atualizar_url;
+  if (location.protocol === "file:") {
+    showNotice("<p>Esta é a cópia local do portal. Para atualizar agora, dê dois cliques em <code>scripts\\atualizar_agora.cmd</code> na pasta do projeto. Ele coleta as vagas (1 a 3 min) e reabre esta página.</p>" +
+      (url ? "<p>Para atualizar o site online, use <a href='" + esc(url) + "' target=_blank rel='noopener noreferrer'>Run workflow no GitHub</a>.</p>" : ""));
+    return;
+  }
+  if (url) {
+    window.open(url, "_blank", "noopener");
+    showNotice("<p>Abri o workflow no GitHub. Clique em <b>Run workflow</b> e depois no botão verde <b>Run workflow</b>. Você precisa estar logado.</p><p>Em cerca de 3 minutos, recarregue esta página.</p>");
+  } else {
+    showNotice("<p>URL do workflow não configurada (<code>site.github_repo</code> no config.yaml).</p>");
+  }
 });
 
 // ---------- cabeçalho / rodapé ----------

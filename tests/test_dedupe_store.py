@@ -106,3 +106,11 @@ def test_hide_filtered_keeps_status(tmp_path, make):
     row = db.execute("select status, trilhas from jobs").fetchone()
     assert tuple(row) == ("nova", "[]")
     assert store.jobs_for_site(db, "2026-12-02T09:00:00+00:00", 14) == []
+
+
+def test_workflow_url():
+    from vagas.render import workflow_url
+    assert workflow_url({}, env={"GITHUB_REPOSITORY": "user/portal-vagas"}) == \
+        "https://github.com/user/portal-vagas/actions/workflows/daily.yml"
+    assert workflow_url({"site": {"github_repo": "a/b"}}, env={}) == "https://github.com/a/b/actions/workflows/daily.yml"
+    assert workflow_url({"site": {"github_repo": ""}}, env={}) is None

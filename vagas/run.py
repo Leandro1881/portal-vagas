@@ -59,6 +59,8 @@ def main(argv=None) -> int:
     ap.add_argument("--sources", help="lista separada por vírgula (padrão: as habilitadas no config)")
     ap.add_argument("--no-url-check", action="store_true")
     ap.add_argument("--sample", type=int, default=0, help="imprime N vagas com nota e explicação")
+    ap.add_argument("--forcar", action="store_true",
+                    help="atualização manual: ignora o cache HTTP (exceto fontes com respeitar_cache_sempre)")
     args = ap.parse_args(argv)
 
     cfg, profile, companies = load_yaml("config.yaml"), load_yaml("profile.yaml"), load_yaml("companies.yaml")
@@ -73,7 +75,10 @@ def main(argv=None) -> int:
     for name in wanted:
         fetch, _label = REGISTRY[name]
         try:
-            items = fetch(client, cfg["fontes"].get(name, {}), companies)
+            src_cfg = dict(cfg["fontes"].get(name, {}))
+            if args.forcar and not src_cfg.get("respeitar_cache_sempre"):
+                src_cfg["cache_ttl_h"] = 0
+            items = fetch(client, src_cfg, companies)
             errs = [e for i in items if "__errors__" in i for e in i["__errors__"]]
             items = [i for i in items if "__errors__" not in i]
             raw.extend(items)
