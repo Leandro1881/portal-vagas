@@ -156,3 +156,41 @@ def test_us_only_signals_restrict_generic_regions():
     assert restrict_generic_regions(["Worldwide"], "We offer a 401(k) for US staff.") == ["Worldwide"]  # um sinal fraco só
     assert restrict_generic_regions(["LATAM"], us) == ["LATAM"]          # região específica não muda
     assert restrict_generic_regions(None, us) is None
+
+
+def test_himalayas_fixture(cfg):
+    from vagas.filters import prefilter
+    from vagas.sources import himalayas
+    raw = load_fixture("himalayas.json")["jobs"]
+    jobs = [himalayas.normalize(j) for j in raw]
+    for j in jobs:
+        _check_schema(j)
+        assert j["modalidade"] == "remoto" and j["url"].startswith("https://himalayas.app/")  # candidatura pelo applicationLink
+        assert j["posted_at"].startswith("2026-")
+    br = [j for j in jobs if j["location"] == "Brazil"]
+    assert len(br) == 2 and all(j["regioes_aceitas"] == ["Brazil"] for j in br)
+    latam = next(j for j in jobs if j["title"].startswith("Data Engineer, Azure"))
+    assert latam["regioes_aceitas"] == ["LATAM"]  # Brasil + vários países
+    pago = next(j for j in jobs if j["salary_min"])
+    assert (pago["salary_min"], pago["currency"], pago["period"]) == (4000, "USD", "month")
+    # salaryPeriod 'annual' por padrão, sem valor: não vira salário
+    assert all(j["currency"] is None for j in jobs if not j["salary_min"] and not j["salary_max"])
+    assert sum(prefilter(j, cfg) for j in jobs) == 3
+    assert himalayas.regions_from_restrictions([]) == ["Worldwide"]
+    assert himalayas.expired({"expiryDate": "100"}) and not himalayas.expired({"expiryDate": None})
+
+
+def test_ashby_fixture():
+    raw = load_fixture("ashby.json")["jobs"]
+    jobs = [ats.normalize_ashby(j, "Empresa X") for j in raw]
+    for j in jobs:
+        _check_schema(j)
+        assert j["modalidade"] == "remoto" and j["regioes_aceitas"] == ["LATAM"]
+        assert j["url"].startswith("https://jobs.ashbyhq.com/")
+    sal = ats._ashby_salary({"shouldDisplayCompensationOnJobPostings": True, "compensation": {
+        "compensationTierSummary": "$100K - $120K", "summaryComponents": [
+            {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 100000, "maxValue": 120000}]}})
+    assert (sal["salary_min"], sal["salary_max"], sal["currency"], sal["period"]) == (100000, 120000, "USD", "year")
+    hidden = {"shouldDisplayCompensationOnJobPostings": False, "compensation": {"summaryComponents": [
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 1, "maxValue": 2}]}}
+    assert ats._ashby_salary(hidden) == {}  # salário que não aparece no anúncio não entra

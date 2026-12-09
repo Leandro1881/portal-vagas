@@ -27,7 +27,7 @@ Opções:
 |---|---|
 | `config.yaml` | fontes, trilhas, filtros de título, regiões aceitas, pesos e penalidades da nota, notificação |
 | `profile.yaml` | **só skills** e lacunas (padrões regex). Sem nenhum dado pessoal. |
-| `companies.yaml` | empresas consultadas em Greenhouse, Lever e Workable. O coletor lê só a seção `aprovadas`. Antes de incluir um token, valide-o na API. |
+| `companies.yaml` | empresas consultadas em Greenhouse, Lever, Workable e Ashby. O coletor lê só a seção `aprovadas`. Antes de incluir um token, valide-o na API. |
 
 **Trilhas** (`config.yaml > trilhas`). Uma vaga pode cair em mais de uma.
 
@@ -53,7 +53,7 @@ A regra fica em `vagas/normalize.py`, função `restrict_generic_regions`.
 
 ## Fontes: o que a documentação e os termos dizem
 
-Verificado em **2026-12-08**. Regra do projeto: nada de scraping de páginas. Só APIs, feeds ou endpoints públicos
+Verificado em **2026-12-08** (Ashby, Himalayas, Jobicy, RemoteOK, SmartRecruiters e Gupy em **2026-12-09**). Regra do projeto: nada de scraping de páginas. Só APIs, feeds ou endpoints públicos
 documentados, e só se o ToS e o robots.txt não proibirem.
 
 ### Em uso
@@ -115,6 +115,42 @@ documentados, e só se o ToS e o robots.txt não proibirem.
   pelo dono do projeto no navegador em 2026-12-08**.
 - O feed traz só as ~100 vagas mais recentes, então `expira_por_ausencia: false`.
 
+**Ashby.** Usa `GET https://api.ashbyhq.com/posting-api/job-board/{empresa}?includeCompensation=true`.
+Lido em 2026-12-09.
+- A doc (https://developers.ashbyhq.com/docs/public-job-posting-api) descreve um GET sem autenticação. O uso
+  previsto é "If you host your own careers page, you can use this data to populate it".
+- A doc não cita restrições a terceiros nem rate limit. É a mesma situação do Greenhouse e do Lever.
+- `https://api.ashbyhq.com/robots.txt` devolve 401, ou seja, não há robots publicado. Pela RFC 9309, um erro 4xx
+  no robots não bloqueia a coleta.
+- **Salário:** só é usado quando `shouldDisplayCompensationOnJobPostings` é true, isto é, quando aparece no anúncio.
+  A moeda e o período vêm de `summaryComponents` (`currencyCode` e `interval`).
+- Empresas aprovadas em `companies.yaml`.
+
+**Himalayas.** Usa `GET https://himalayas.app/jobs/api/search?q=...&country=BR&sort=recent`. Lido em 2026-12-09.
+- **Página da API** (https://himalayas.app/api):
+  - não precisa de chave; com chave gratuita o limite é 60/min, sem chave é "lower" (sem número publicado);
+  - "Show a visible link to the job on Himalayas or to himalayas.app as the source";
+  - "Remove jobs once they expire".
+- **Termos** (https://himalayas.app/terms):
+  - §30A libera o uso da API "in line with their published documentation and rate limits";
+  - §113 permite uso pessoal "You do not need to ask us first", exige candidatura pelo `applicationLink` e
+    atribuição, e proíbe repassar as vagas a "other job boards, aggregators, job search engines, Google Jobs".
+- **Como cumprimos:**
+  - o link da vaga é o `applicationLink`, uma página no himalayas.app;
+  - o card mostra "Fonte: Himalayas";
+  - vagas com `expiryDate` vencido são descartadas;
+  - o site não emite JSON-LD `JobPosting` nem feed.
+- **robots.txt:** bloqueia `/jobs*&page=`, então lemos só a página 1 de cada busca, com até 20 vagas. Por isso
+  `expira_por_ausencia: false`.
+- **Salário:** `salaryPeriod` vem "annual" por padrão mesmo sem salário. Só usamos quando há valor e `currency`.
+
+### Lidas e não ligadas (2026-12-09)
+
+| Fonte | O que encontramos |
+|---|---|
+| Jobicy | A API pública (`/api/jobs`) é permitida com crédito e link para a vaga, com no máximo 1 coleta por hora. Só devolve vagas dos últimos 7 dias. No teste com `geo=latam,brazil`, só 2 de 200 vagas eram de dados. Pode ser ligada depois. |
+| RemoteOK | A API (`/api`) exige link de volta sem `nofollow` e citar "Remote OK" como fonte. No teste, 0 de 100 vagas eram de dados. |
+
 ### Descartadas
 
 | Fonte | Motivo |
@@ -123,6 +159,8 @@ documentados, e só se o ToS e o robots.txt não proibirem.
 | Torre | O robots.txt tem `Disallow: /api/`. A ToS proíbe "spider, crawl, or scrape". Não há API pública de vagas sem key. |
 | Wellfound | A ToS (III.4 e III.6) proíbe "scraping" e "any automated system". Não há API pública de vagas. |
 | LinkedIn | Proibido pela regra do projeto. |
+| SmartRecruiters | O `https://api.smartrecruiters.com/robots.txt` tem `User-agent: *` / `Disallow: /`. Só o LinkedInBot é liberado. |
+| Gupy | A API de vagas (`api.gupy.io/api/v1/jobs`) exige token Bearer. Pela doc, só clientes dos planos Premium e Enterprise geram o token ("The Gupy API is available to customers on the Premium and Enterprise plans"). Não há endpoint público documentado. |
 
 ## Boas práticas de coleta
 

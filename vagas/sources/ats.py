@@ -1,4 +1,4 @@
-"""Job boards públicos de ATS: Greenhouse, Lever e Workable. Só consulta empresas aprovadas em companies.yaml.
+"""Job boards públicos de ATS: Greenhouse, Lever, Workable e Ashby. Só consulta empresas aprovadas em companies.yaml.
 - Greenhouse Job Board API: https://developers.greenhouse.io/job-board.html (GET sem auth)
 - Lever Postings API: https://github.com/lever/postings-api ("published postings are publicly viewable")
 - Workable: endpoint público citado na help center (www.workable.com/api/accounts/{sub} redireciona para o widget)."""
@@ -123,6 +123,56 @@ def fetch_workable(client, cfg: dict, companies: dict) -> list[dict]:
             data = client.get(f"https://apply.workable.com/api/v1/widget/accounts/{c['token']}",
                               params={"details": "true"}, ttl_s=ttl).json()
             out.extend(normalize_workable(j, c.get("nome") or data.get("name") or c["token"]) for j in data.get("jobs", []))
+        except Exception as e:
+            errors.append(f"{c['token']}: {e}")
+    if errors:
+        out.append({"__errors__": errors})
+    return out
+
+
+# ---------------- Ashby ----------------
+# Public Job Posting API: https://developers.ashbyhq.com/docs/public-job-posting-api (GET sem auth, lida em 2026-12-09)
+_ASHBY_MOD = {"Remote": "remoto", "Hybrid": "hibrido", "OnSite": "presencial"}
+_ASHBY_PERIOD = {"1 YEAR": "year", "1 MONTH": "month", "1 HOUR": "hour"}
+
+
+def _ashby_salary(j: dict) -> dict:
+    """Só usa salário que a empresa mostra no anúncio (shouldDisplayCompensationOnJobPostings)."""
+    if not j.get("shouldDisplayCompensationOnJobPostings"):
+        return {}
+    comp = j.get("compensation") or {}
+    for c in comp.get("summaryComponents") or []:
+        period = _ASHBY_PERIOD.get(c.get("interval") or "")
+        if c.get("compensationType") == "Salary" and c.get("currencyCode") and period and (c.get("minValue") or c.get("maxValue")):
+            return {"salary_min": c.get("minValue"), "salary_max": c.get("maxValue"), "currency": c["currencyCode"],
+                    "period": period, "salary_raw": comp.get("compensationTierSummary") or comp.get("scrapeableCompensationSalarySummary")}
+    return {}
+
+
+def normalize_ashby(j: dict, company: str) -> dict:
+    locs = [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations") or []]
+    loc = "; ".join(l for l in locs if l) or None
+    desc = j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml"))
+    sal = _ashby_salary(j) or parse_salary_text(desc) or {}
+    mod = infer_modalidade(loc, desc, _ASHBY_MOD.get(j.get("workplaceType") or ""), j.get("title"))
+    return make_job(
+        source="ashby", source_job_id=j.get("id"), title=j.get("title"), company=company, location=loc,
+        is_remote=(mod == "remoto") if mod else None, modalidade=mod,
+        regioes_aceitas=infer_regions_with_title(loc, j.get("title")), seniority_inferida=infer_seniority(j.get("title")),
+        salary_min=sal.get("salary_min"), salary_max=sal.get("salary_max"), currency=sal.get("currency"),
+        period=sal.get("period"), salary_raw=sal.get("salary_raw"), posted_at=to_iso(j.get("publishedAt")),
+        url=j.get("jobUrl"), description=desc,
+    )
+
+
+def fetch_ashby(client, cfg: dict, companies: dict) -> list[dict]:
+    ttl = cfg.get("cache_ttl_h", 6) * 3600
+    out, errors = [], []
+    for c in _approved(companies, "ashby"):
+        try:
+            data = client.get(f"https://api.ashbyhq.com/posting-api/job-board/{c['token']}",
+                              params={"includeCompensation": "true"}, ttl_s=ttl).json()
+            out.extend(normalize_ashby(j, c.get("nome") or c["token"]) for j in data.get("jobs", []) if j.get("isListed", True))
         except Exception as e:
             errors.append(f"{c['token']}: {e}")
     if errors:

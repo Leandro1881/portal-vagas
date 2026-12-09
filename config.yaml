@@ -37,6 +37,15 @@ fontes:
       - https://weworkremotely.com/remote-jobs.rss
     cache_ttl_h: 6
     expira_por_ausencia: false  # o feed só traz as ~100 vagas mais recentes
+  ashby:
+    enabled: true            # usa só as empresas aprovadas em companies.yaml
+    cache_ttl_h: 6
+  himalayas:
+    enabled: true            # termos lidos em 2026-12-09: uso pessoal ok, atribuição + applicationLink obrigatórios
+    queries: ["data engineer", "analytics engineer", "engenheiro de dados", "analytics"]
+    country: BR              # a API inclui também as vagas abertas ao mundo todo
+    cache_ttl_h: 6
+    expira_por_ausencia: false  # só a página 1 de cada busca (robots.txt bloqueia &page=): sumir não é fechar
 
 titulos:
   # termo -> pontos de título (0..peso de título). Busca sem acento e sem diferenciar maiúsculas.
@@ -46,6 +55,10 @@ titulos:
     analytics engineering: 22
     engenheiro de analytics: 25
     engenheira de analytics: 25
+    analytics developer: 15
+    bi engineer: 15
+    engenheiro de bi: 15
+    engenheira de bi: 15
   de:
     data engineer: 22
     engenheiro de dados: 22
@@ -54,6 +67,10 @@ titulos:
     ingeniero de datos: 20
     ingeniera de datos: 20
     data engineering: 18
+    big data engineer: 22
+    data platform engineer: 20
+    dataops engineer: 15
+    data developer: 15
   excluidos: [junior, jr, associate, entry level, intern, internship, estagio, estagiario, estagiaria, trainee, manager, gerente, head, director, diretor, diretora, coordenador, coordinator]
 
 regioes_aceitas: [Brazil, LATAM, Americas, Worldwide, Anywhere]

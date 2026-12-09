@@ -48,7 +48,13 @@ aprovadas:
     - {token: metabase, nome: Metabase, nota: "21 / 1 / 1 - AE Remote North & South America"}
     - {token: applydigital, nome: Apply Digital, nota: "13 / 1 / 0"}
     - {token: zartis, nome: Zartis, nota: "4 / 0 / 0"}
+    - {token: loadsmart, nome: Loadsmart, nota: "18 vagas, 0 de dados hoje; já teve AE Remote Brazil - verificado 2026-12-09"}
     - {token: xepelin, nome: Xepelin, nota: "13 / 0 / 0"}
+  ashby:
+    - {token: truelogic, nome: Truelogic, nota: "70 vagas, 6 de dados (Senior DE LatAm Remote) - verificado 2026-12-09"}
+    - {token: datafold, nome: Datafold, nota: "2 vagas, 0 de dados hoje; já teve Forward Deployed DE Latin America"}
+    - {token: puzzle-consulting-services, nome: Puzzle Consulting Services, nota: "5 vagas, 0 de dados hoje; remoto LATAM"}
+    - {token: moovx, nome: Moovx, nota: "1 vaga, 0 de dados hoje; remoto LATAM"}
   workable: []
     # Nenhuma conta testada tinha vagas. A Workable limita (429) quem consulta contas
     # inexistentes; só inclua contas confirmadas.

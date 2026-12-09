@@ -1,0 +1,77 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "vaga-1",
+   "title": "Data Engineer - Open Application",
+   "department": "Pipeline",
+   "team": "Pipeline",
+   "employmentType": "FullTime",
+   "location": "LatAm",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [],
+   "publishedAt": "2025-01-15T10:35:46.340+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/empresa/vaga-1",
+   "applyUrl": "https://jobs.ashbyhq.com/empresa/vaga-1/application",
+   "descriptionHtml": null,
+   "descriptionPlain": "ABOUT Empresa\n\nAt Empresa we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n\nOur team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n\nBy applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n\n\n\n\nRESPONSIBILITIES\n\n - 5+ years working on the role professionally.\n\n - Coding:\n   \n   - Coding Python and use in data processing solutions and related data technologies like Pandas, and PySpark.\n   \n   - Consume data from different sources like REST APIs.\n\n - Data Stores:\n   \n   - Work with relational and non-relational data stores (like: HBASE, Cassandra or MongoDB; S3, blobs).\n     \n     - Consumption;\n     \n     - Design.\n   \n   - Data Streams (Kafka, Kinesis, Flume,) and message queuing (SQS, SNS, RabbitMQ, etc).\n   \n   - Ensure that the data model scales and enables high performance.\n   \n   - Distributed data stores.\n\n - Processing:\n   \n   - Data/Stream processing (Spark, Flink, Hadoop).\n   \n   - Data pipelines, data ingestion pipelines, scalable streaming data pipelines processing.\n   \n   - ETL using solutions:\n     \n     - Talend;\n     \n     - Informatica;\n     \n     - SQL Server Integration Services (SSIS).\n\n - Reporting & Analytics:\n   \n   - Data warehouse (Snowflake, Redshift, Hive).\n     \n     - Implementation of data warehouse solutions, providing near real-time data to a variety of client systems;\n     \n     - Using SQL databases to construct data storage.\n   \n   - Reporting / BI, design, implementation, and enhancement of BI tool is a plus.\n     \n     - Looker;\n     \n     - Power BI;\n     \n     - Tableau.\n\n - Experience designing and implementing data applications and services on the public cloud, AWS, GCP, or Azure using PaaS platforms.\n\n - Familiarity with data privacy regulations and best practices\n\n\n\n\nIT WILL BE GREAT IF YOU ALSO KNOW\n\n - Experience with Data Visualization tools such as Tableau.\n\n - Data processing architecture like Lambda Architecture.\n\n - Indexing (SolR or ElasticSearch).\n\n - Prior experience converting Jupyter Notebooks into production processes.\n\n - Data pipeline and workflow management tools.\n   \n   - Airflow.\n\n - Data lakes.\n\n\n\n\nWHAT WE OFFER\n\n - 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection.\n\n - Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings.\n\n - Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed.\n\n - Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock.\n\n - Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Industry-Leading U.S. Companies.\n\n\n\n\nWHY YOU’LL LIKE WORKING HERE\n\n - A Culture That Values You: We prioritize well-being and work-life balance, offering engagement activities and fostering dynamic teams to ensure you thrive both personally and professionally.\n\n - Diverse, Global Network: Connect with over 600 professionals in 25+ countries, expand your network, and collaborate with a multicultural team from Latin America.\n\n - Team Up with Skilled Professionals: Join forces with senior talent. All of our team members are ",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "vaga-2",
+   "title": "Senior Data Engineer - Advertising",
+   "department": "Operations",
+   "team": "Delivery",
+   "employmentType": "FullTime",
+   "location": "LatAm",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-07T20:08:32.674+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/empresa/vaga-2",
+   "applyUrl": "https://jobs.ashbyhq.com/empresa/vaga-2/application",
+   "descriptionHtml": null,
+   "descriptionPlain": "ABOUT Empresa\n\nAt Empresa we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n\nOur team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n\nBy applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n\n\n\n\nOUR CLIENT\n\nOur client is a global technology and creative network that brings together engineering and creative expertise in equal measure to help businesses drive innovation, digital transformation, and long-term growth. As part of a leading global marketing and communications group, the company combines strategy, design, and technology to deliver end-to-end digital experiences and solutions. Its portfolio includes partnerships with some of the world's most recognized brands across industries such as technology, finance, media, sports, and consumer goods.\n\n\n\nJOB SUMMARY\n\nWe are seeking a hands-on Senior Data Engineer to build scalable data infrastructure to support data-driven insights and predictive and generative AI models. The Senior Data Engineer will lead technical workstreams, contribute to defining data engineering best practices, and mentor other engineers while collaborating closely with Machine Learning Engineering teams and cross-functional stakeholders to solve complex data challenges.\n\n\n\n\nRESPONSIBILITIES\n\n - Design, build, and scale data pipelines and infrastructure for ingestion, transformation, storage, and serving\n\n -  Collaborate with the Machine Learning Engineering team to support model training, evaluation, and serving\n\n -  Identify opportunities to improve team processes, tooling, and ways of working\n\n -  Contribute to thought leadership, internal knowledge sharing, and community of practice efforts\n\n -  Translate business needs into elegant, product-minded data solutions that drive measurable business value\n\n -  Integrate marketing data sources (GA4, advertising platforms, CRMs, CDPs) into reliable, well-modeled datasets\n\n -  Establish data engineering standards, documentation, and monitoring practices for data quality and reliability\n\n -  Apply AI-powered coding, agentic engineering, and AI-enabled workflows to accelerate delivery\n\n\n\n\nQUALIFICATIONS AND JOB REQUIREMENTS\n\n\n\nMust have\n\n - 5+ years of data engineering experience with a strong track record of ownership and impact, including building data pipelines and infrastructure from the ground up.\n\n -  Deep expertise in cloud data platforms, with clear, well-reasoned opinions on which work best and why\n\n -  Proficiency in Python and SQL for data processing and ETL\n\n -  Experience building and deploying data workloads in cloud environments (AWS, GCP, or Azure)\n\n -  Strong product orientation, with the ability to identify opportunities, prioritize initiatives, and deliver measurable business value\n\n -  Hands-on experience with AI-powered coding, agentic engineering, and AI-enabled workflows\n\n -  Proven experience mentoring others, establishing engineering standards, and contributing to a culture of learning\n\n -  Familiarity with marketing data ecosystems (GA4, advertising platforms, CRMs, CDPs)\n\n -  Solid software engineering fundamentals: version control, testing, code review, and CI/CD\n\n -  Strong communication skills, with the ability to work with every technical level at an organization that is 50/50 tech and creative\n\n -  Experience working in complex, am",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "vaga-3",
+   "title": "Senior Front-end Engineer - Open Application",
+   "department": "Pipeline",
+   "team": "Pipeline",
+   "employmentType": "FullTime",
+   "location": "LatAm",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [],
+   "publishedAt": "2025-01-15T10:36:04.937+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/empresa/vaga-3",
+   "applyUrl": "https://jobs.ashbyhq.com/empresa/vaga-3/application",
+   "descriptionHtml": null,
+   "descriptionPlain": "ABOUT Empresa\n\nAt Empresa we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.\n\nOur team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.\n\nBy applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.\n\n\n\n\nRESPONSIBILITIES\n\n - 5+ years working on software development professionally.\n\n - The ability to create well-responsive, accessible, and performant web interfaces managed by clean UI code using a modern framework (React, Vue, Angular).\n\n - Solid experience with the standard tech stack for your technology of choice (like: Redux, MobX, etc).\n\n - Deep understanding of all web-related technologies and protocols (like HTTP/S, TLS, Sockets, REST, etc).\n\n - Experience working with mobile-first applications.\n\n - Knowledge about how to work with containerized application development (Docker).\n\n - Strong computer science foundation.\n\n\n\n\nIT WILL BE GREAT IF YOU ALSO KNOW\n\n - Accessibility rules and standards and how to apply them to a web application.\n\n - How to create mobile native applications using JavaScript-based frameworks like React Native.\n\n - Experience with Server-Side Rendering (like Nextjs or vue-server-render).\n\n - How to create SEO-friendly applications.\n\n - How to create a Progressive Web App.\n\n - How to set up and maintain a CI environment to enable continuous delivery.\n\n - Experience consuming GraphQL API.\n\n - How to work with applications and services on the public cloud, AWS, GCP, or Azure.\n\n\n\n\nWHAT WE OFFER\n\n - 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection.\n\n - Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings.\n\n - Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed.\n\n - Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock.\n\n - Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Industry-Leading U.S. Companies.\n\n\n\n\nWHY YOU’LL LIKE WORKING HERE\n\n - A Culture That Values You: We prioritize well-being and work-life balance, offering engagement activities and fostering dynamic teams to ensure you thrive both personally and professionally.\n\n - Diverse, Global Network: Connect with over 600 professionals in 25+ countries, expand your network, and collaborate with a multicultural team from Latin America.\n\n - Team Up with Skilled Professionals: Join forces with senior talent. All of our team members are seasoned experts, ensuring you're working with the best in your field.\n\n\n\nApply now!\n\n ",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  }
+ ]
+}

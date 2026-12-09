@@ -1,4 +1,4 @@
-from . import ats, getonboard, remotive, weworkremotely
+from . import ats, getonboard, himalayas, remotive, weworkremotely
 
 # nome -> (função fetch, rótulo exibido como "Fonte: ...")
 REGISTRY = {
@@ -8,5 +8,7 @@ REGISTRY = {
     "lever": (ats.fetch_lever, "Lever"),
     "workable": (ats.fetch_workable, "Workable"),
     "weworkremotely": (weworkremotely.fetch, "We Work Remotely"),
+    "ashby": (ats.fetch_ashby, "Ashby"),
+    "himalayas": (himalayas.fetch, himalayas.LABEL),
 }
 LABELS = {k: v[1] for k, v in REGISTRY.items()}
