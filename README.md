@@ -1,10 +1,76 @@
-# Portal de vagas pessoal (Analytics Engineer / Data Engineer)
+# Portal de vagas: pipeline de dados diário (Analytics Engineer / Data Engineer)
 
-Coleta vagas de fontes com API ou feed público permitido. Normaliza tudo num schema único e dá a cada vaga uma
-nota de aderência de 0 a 100, determinística e explicável. O resultado vira uma página estática
-(`site/index.html`). O histórico fica em SQLite (`data/vagas.db`).
+Pipeline de dados ponta a ponta que roda todo dia sozinho. Ele coleta vagas de 8 fontes públicas, normaliza tudo num
+schema único, deduplica, guarda o histórico com ciclo de status e dá a cada vaga uma nota de aderência de 0 a 100,
+determinística e explicável. O resultado é publicado como site estático.
 
-> Fontes ativas: Get on Board, Remotive, We Work Remotely, Greenhouse (29 empresas) e Lever (8 empresas).
+**Site ao vivo:** https://leandro1881.github.io/portal-vagas/ (atualizado diariamente pelo GitHub Actions)
+
+## Arquitetura
+
+```mermaid
+flowchart LR
+    subgraph Fontes["Ingestão: 8 fontes"]
+        A1["APIs REST<br/>Get on Board · Remotive<br/>Himalayas · Jobicy"]
+        A2["APIs de ATS<br/>Greenhouse · Lever · Ashby"]
+        A3["RSS/XML<br/>We Work Remotely"]
+    end
+    Fontes --> N["Normalização<br/>schema único · região<br/>salário · senioridade"]
+    N --> F["Filtros e trilhas<br/>título · região · idade"]
+    F --> S["Score 0–100<br/>regras em YAML"]
+    S --> D["Dedupe<br/>URL canônica + empresa/título"]
+    D --> DB[("SQLite<br/>upsert incremental<br/>nova · vista · expirada")]
+    DB --> R["Site estático<br/>GitHub Pages"]
+    DB --> RP["Relatório<br/>por execução"]
+```
+
+Orquestração: GitHub Actions com cron diário. Cada execução roda os testes, coleta, grava e publica. O SQLite e o
+cache HTTP persistem entre execuções pelo cache do Actions.
+
+## Destaques de engenharia
+
+- **Ingestão heterogênea:** 8 conectores isolados (`vagas/sources/`) para JSON REST, APIs de ATS e RSS. Cada um
+  devolve o mesmo contrato de dados.
+- **Modelagem e normalização:** schema único com região, modalidade, salário (moeda e período só quando a fonte
+  informa), senioridade e stack. Inclui regras de qualidade, como detectar vaga "Worldwide" que na verdade é só EUA.
+- **Carga incremental idempotente:** upsert por id estável, `first_seen_at` por vaga e ciclo de status
+  `nova → vista → expirada`. A expiração vem de ausência na fonte (só em fontes de listagem completa) ou de URL com
+  404/410.
+- **Deduplicação entre fontes:** primeiro por URL canônica, depois por empresa + título. Fica a versão de maior nota.
+- **Regra de negócio configurável e auditável:** a nota é 100% declarativa em `config.yaml` (pesos, penalidades,
+  trilhas). Cada vaga mostra "Por que essa nota", com o detalhe por critério.
+- **Qualidade:** 38 testes com pytest sobre fixtures reais anonimizadas. O CI roda os testes antes de cada publicação.
+- **Resiliência e coleta responsável:** só APIs e feeds documentados, com ToS e robots.txt verificados por fonte.
+  Rate limit de 1 req/s por domínio, cache em disco, backoff exponencial em 429/5xx respeitando `Retry-After`. Se uma
+  fonte falha, o erro vai para o relatório e a execução continua.
+- **Privacidade:** nenhum dado pessoal no repositório. Credenciais só em variáveis de ambiente ou GitHub Secrets.
+
+## Stack
+
+Python 3.12 (httpx, feedparser, PyYAML) · SQLite · pytest · GitHub Actions (cron, cache, artifacts) · GitHub Pages
+
+## Estrutura
+
+```
+vagas/
+  sources/     conectores por fonte (ats, getonboard, himalayas, jobicy, remotive, weworkremotely)
+  net.py       cliente HTTP: rate limit, cache, backoff
+  normalize.py schema único e regras de região, salário e senioridade
+  filters.py   filtros e trilhas
+  score.py     nota de aderência explicável
+  dedupe.py    deduplicação entre fontes
+  store.py     SQLite: upsert, histórico e expiração
+  render.py    geração do site estático
+  run.py       orquestra a execução
+tests/         testes e fixtures reais anonimizadas
+config.yaml    fontes, trilhas, filtros e pesos da nota
+```
+
+---
+
+# Documentação técnica
+
+> Fontes ativas: Get on Board, Remotive, We Work Remotely, Greenhouse, Lever, Ashby, Himalayas e Jobicy.
 > Workable está pronta, mas sem empresas.
 
 ## Como rodar
